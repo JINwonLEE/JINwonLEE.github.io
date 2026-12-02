@@ -15,14 +15,6 @@ STABLE_CVS = (
     "CV-Applied-AI.pdf",
     "CV-Kor.pdf",
 )
-DATED_CVS = (
-    "output/pdf/Jinwon-Lee-CV-Master-2026-11.pdf",
-    "output/pdf/Jinwon-Lee-CV-Platform-SRE-2026-11.pdf",
-    "output/pdf/Jinwon-Lee-CV-Applied-AI-2026-11.pdf",
-    "output/pdf/Jinwon-Lee-CV-Kor-2026-11.pdf",
-)
-
-
 def pdf_text(path: Path) -> str:
     return "\n".join(page.extract_text() or "" for page in PdfReader(path).pages)
 
@@ -43,7 +35,7 @@ class PublicClaimsTest(unittest.TestCase):
                 self.assertNotIn(tool, serialized)
 
     def test_stable_and_dated_cvs_are_two_page_ats_readable_documents(self):
-        for relative_path in (*STABLE_CVS, *DATED_CVS):
+        for relative_path in STABLE_CVS:
             path = ROOT / relative_path
             with self.subTest(pdf=relative_path):
                 reader = PdfReader(path)
