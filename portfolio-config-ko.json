@@ -7,7 +7,7 @@
     "phone": "+82 10-2422-1429",
     "location": "서울, 대한민국",
     "avatar": "./assets/images/profile-photo.jpg",
-    "cv_file": "./CV-Kor.pdf?v=20261115-1"
+    "cv_file": "./CV-Kor.pdf?v=20261202-1"
   },
 
   "social": {
@@ -214,11 +214,11 @@
       "title": "전사 AI 챗봇 플랫폼 (약 3만 사용자)",
       "category": "인프라",
       "description": "30,000명 임직원이 사용하는 엔터프라이즈 AI 챗봇 플랫폼의 Kubernetes 기반 애플리케이션 전달, 신뢰성, 데이터 보호",
-      "detailedDescription": "사내 Kubernetes 클러스터에서 30,000명의 임직원이 사용하는 전사 AI 챗봇 플랫폼 운영을 주도했습니다. 인프라, 플랫폼, 애플리케이션 운영을 담당하며 내부 보안, 인증, 데이터 보호 표준을 준수하는 운영 구조를 만들었습니다.",
+      "detailedDescription": "사내 Kubernetes 클러스터에서 30,000명의 임직원이 사용하는 전사 AI 챗봇의 프로덕션 전달과 애플리케이션 신뢰성을 리딩했습니다. 개발·스테이징·프로덕션 릴리스를 담당하며 내부 보안, 인증, 데이터 보호 기준을 지켰고, 운영 진단에 쓰는 관측 환경을 구축했습니다.",
       "problem": "수만 명의 임직원이 안정적으로 사용할 수 있는 내부 AI 어시스턴트 플랫폼이 필요했습니다.",
       "role": "개발·스테이징·프로덕션 전반의 플랫폼 및 애플리케이션 신뢰성을 리딩하고 릴리스와 보안·운영 요구사항을 연결했습니다.",
       "engineering": "Kubernetes 운영, Helm/Helmfile IaC, AI 서비스 배포, 인증, 데이터 보호 기준 준수",
-      "outcome": "전사 AI 서비스에 필요한 프로덕션 운영 기준과 배포 흐름을 지원했습니다.",
+      "outcome": "30,000명이 쓰는 전사 AI 서비스에 개발·스테이징·프로덕션을 잇는 하나의 릴리스 경로와 운영 진단용 관측 환경을 갖췄습니다.",
       "relevance": "대규모 내부 사용자 기반을 위한 엔터프라이즈 애플리케이션 전달 및 프로덕션 책임 경험입니다.",
       "technologies": ["Kubernetes", "사내 클러스터", "애플리케이션 전달", "ArgoCD", "Helm", "Helmfile"],
       "image": "./assets/images/thumb-enterprise-chatbot.svg",

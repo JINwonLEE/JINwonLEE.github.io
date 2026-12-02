@@ -7,7 +7,7 @@
     "phone": "+82 10-2422-1429",
     "location": "Seoul, South Korea",
     "avatar": "./assets/images/profile-photo.jpg",
-    "cv_file": "./CV-Eng.pdf?v=20261115-1"
+    "cv_file": "./CV-Eng.pdf?v=20261202-1"
   },
 
   "social": {
@@ -214,11 +214,11 @@
       "title": "Company-wide AI Chatbot Platform (30K Users)",
       "category": "infrastructure",
       "description": "Enterprise AI chatbot platform serving 30,000 employees with Kubernetes-based application delivery, reliability, and data protection.",
-      "detailedDescription": "Led the operation of a company-wide AI chatbot platform serving 30,000 employees on internal Kubernetes clusters. Responsibilities covered end-to-end infrastructure, platform, and application operations while meeting internal security, authentication, and data protection standards.",
+      "detailedDescription": "Led production delivery and application reliability for a company-wide AI chatbot serving 30,000 employees on internal Kubernetes clusters. Owned releases across development, staging, and production while meeting internal security, authentication, and data protection standards, and deployed the observability used for operational diagnosis.",
       "problem": "Provide a reliable internal AI assistant platform for tens of thousands of employees.",
       "role": "Led platform and application reliability across development, staging, and production, connecting releases with security and operational requirements.",
       "engineering": "Kubernetes operations, Helm/Helmfile IaC, AI service delivery, authentication, and data protection compliance.",
-      "outcome": "Supported a company-wide AI service with production-grade operating standards.",
+      "outcome": "Gave a company-wide AI service used by 30,000 employees one release path across development, staging, and production, with shared observability for operational diagnosis.",
       "relevance": "Shows enterprise application delivery and production ownership for a large internal user base.",
       "technologies": ["Kubernetes", "Internal Cluster", "Application Delivery", "ArgoCD", "Helm", "Helmfile"],
       "image": "./assets/images/thumb-enterprise-chatbot.svg",
