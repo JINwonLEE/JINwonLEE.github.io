@@ -66,8 +66,8 @@
       <section class="section reveal" id="about" aria-labelledby="about-heading">
         <h2 class="section-title" id="about-heading">About</h2>
         <div class="prose">
-          <p>For about eight years I have been taking agent applications, cloud platforms, and user-facing services into production. At <strong>Samsung Electronics</strong> I lead the design and operation of an internal <a href="#projects">AX Agent Platform</a> on AWS EKS with a team of nine. Before that I led operations of a Microsoft-collaborative B2C generative AI service on Azure with a team of three through its Korea and UK launches and early stabilization.</p>
-          <p>At Samsung Research I tuned and improved the English-to-Korean translation model behind the <strong>Galaxy Z Fold6</strong> live interpretation feature, then led operations and DevOps for a company-wide AI chatbot used by <strong>30,000 employees</strong> with a team of four for a year. Earlier I built Kubernetes platforms and a Linux packet-mirroring application measured at up to <strong>130,000 packets per second</strong> in Samsung's Network Division, and worked on an OS-level AI assistant at TmaxOS.</p>
+          <p>For about eight years I have been taking agent applications, cloud platforms, and user-facing services into production. At <strong>Samsung Electronics</strong> I led the design and operation of an internal <a href="#projects">AX Agent Platform</a> on AWS EKS, and before that led operations of a <strong>Microsoft-collaborative B2C generative AI service</strong> on Azure through its Korea and UK launches and early stabilization.</p>
+          <p>At Samsung Research I tuned and improved the English-to-Korean translation model behind the <strong>Galaxy Z Fold6</strong> live interpretation feature, then led operations and DevOps for a company-wide AI chatbot used by <strong>30,000 employees</strong> for a year. Earlier I built Kubernetes platforms and a Linux packet-mirroring application measured at up to <strong>130,000 packets per second</strong> in Samsung's Network Division, and worked on an OS-level AI assistant at TmaxOS.</p>
           <p>I started in research: my master's work at UNIST on <a href="#research">distributed CNN training</a> reported up to a 2.3× speedup. Outside work I am building <a href="#projects">OfferNow</a>, a job recommendation service that shows the CV evidence behind every match.</p>
         </div>
       </section>
@@ -76,39 +76,75 @@
         <h2 class="section-title" id="experience-heading">Experience</h2>
         <ol class="rows">
           <li class="row">
-            <div class="row-meta">2026 – Present</div>
+            <div class="row-meta">Jul. 2026 – Dec. 2026</div>
             <div class="row-body">
-              <h3>Samsung Electronics · AX Development Group</h3>
-              <p class="row-role">SRE / AI Platform Engineer</p>
-              <p>Led design and operation of the AX Agent Platform on AWS EKS (team of 9); governed self-service application delivery; existing LLM Gateway API integration; led operations of a Microsoft-collaborative B2C generative AI service through Korea and UK launches (team of 3).</p>
-              <ul class="chips"><li>AWS EKS</li><li>Kubernetes</li><li>Azure</li><li>AuthN/AuthZ</li><li>LLM Gateway API</li></ul>
+              <h3>Led AX Agent Platform design and operation</h3>
+              <p class="row-role">Samsung Electronics, AX Development Group · SRE / AI Platform Engineer</p>
+              <p>Led the design and operation of an internal AX Agent Platform on AWS EKS. Adapted the agent runtime to enterprise deployment standards and delivered self-service deployment with automatic domains and authorized-only access, authentication, authorization, security, and governance controls, and integration with the existing enterprise LLM Gateway API. The platform has since been handed over to another owner.</p>
+              <ul class="chips"><li>AWS EKS</li><li>Kubernetes</li><li>AuthN/AuthZ</li><li>Governance</li><li>LLM Gateway API</li></ul>
             </div>
           </li>
           <li class="row">
-            <div class="row-meta">2024 – 2025</div>
+            <div class="row-meta">Jan. 2026 – Jun. 2026</div>
             <div class="row-body">
-              <h3>Samsung Research</h3>
-              <p class="row-role">SRE / AI Platform Engineer</p>
-              <p>English-to-Korean translation model tuning for Galaxy Z Fold6 live interpretation; led operations and DevOps for a 30,000-employee AI chatbot (team of 4, one year); Kubernetes delivery pipelines and observability across development, staging, and production.</p>
-              <ul class="chips"><li>Machine translation</li><li>Model tuning</li><li>Kubernetes</li><li>ArgoCD</li><li>Helm/Helmfile</li><li>GitHub Actions</li><li>OpenTelemetry</li><li>Grafana</li><li>Prometheus</li></ul>
+              <h3>Led operations of a Microsoft-collaborative B2C generative AI service</h3>
+              <p class="row-role">Samsung Electronics, AX Development Group · SRE / AI Platform Engineer</p>
+              <p>Led operations of an Azure-based B2C generative AI service built in collaboration with Microsoft for five months, covering Korea and UK launch readiness, initial production operations, incident response, and stabilization.</p>
+              <ul class="chips"><li>Azure</li><li>Kubernetes</li><li>Generative AI</li><li>Incident response</li><li>Microsoft</li></ul>
             </div>
           </li>
           <li class="row">
-            <div class="row-meta">2021 – 2024</div>
+            <div class="row-meta">Jan. 2025 – Dec. 2025</div>
             <div class="row-body">
-              <h3>Samsung Electronics · Network Division</h3>
-              <p class="row-role">SRE &amp; Software Engineer</p>
-              <p>Containerized application delivery, OpenShift/Kubernetes/EKS, Bash-based one-click Kubernetes provisioning, and high-throughput Linux packet processing.</p>
-              <ul class="chips"><li>OpenShift</li><li>Kubernetes</li><li>AWS EKS</li><li>Docker</li><li>Bash</li><li>Linux</li></ul>
+              <h3>Led operations and DevOps for the company AI chatbot</h3>
+              <p class="row-role">Samsung Research · SRE / AI Platform Engineer</p>
+              <p>Led operations and DevOps for a company-wide AI chatbot used by 30,000 employees for one year. Tied development, staging, and production releases to security requirements and built and ran container delivery pipelines and Grafana, Prometheus, and OpenTelemetry observability.</p>
+              <ul class="chips"><li>Kubernetes</li><li>ArgoCD</li><li>Helm/Helmfile</li><li>GitHub Actions</li><li>OpenTelemetry</li><li>Grafana</li><li>Prometheus</li></ul>
             </div>
           </li>
           <li class="row">
-            <div class="row-meta">2019 – 2020</div>
+            <div class="row-meta">Jul. 2024 – Jan. 2025</div>
             <div class="row-body">
-              <h3>TmaxOS &amp; TmaxCloud</h3>
-              <p class="row-role">Software &amp; Platform Engineer</p>
-              <p>OS-level AI assistant inference and integration; asynchronous application flows; Kubernetes CI/CD and registry operators.</p>
-              <ul class="chips"><li>Model inference</li><li>Kubernetes Operators</li><li>CI/CD</li><li>Container registry</li></ul>
+              <h3>Galaxy Z Fold6 live interpretation: EN→KO translation model tuning</h3>
+              <p class="row-role">Samsung Research · SRE / AI Platform Engineer</p>
+              <p>Owned tuning and performance improvement of the English-to-Korean translation model behind the live interpretation feature on the Galaxy Z Fold6. Also contributed to LLM evaluation work for machine translation.</p>
+              <ul class="chips"><li>Machine translation</li><li>Model tuning</li><li>English→Korean</li></ul>
+            </div>
+          </li>
+          <li class="row">
+            <div class="row-meta">Jan. 2021 – Jun. 2024</div>
+            <div class="row-body">
+              <h3>Cloud platforms and Kubernetes automation</h3>
+              <p class="row-role">Samsung Electronics, Network Division · SRE &amp; Software Engineer</p>
+              <p>Designed and delivered containerized applications with Docker, Helm, Kubernetes Operators, and AWS EKS, ECS, Route 53, RDS, and IAM, and built and ran OpenShift, Kubernetes, and EKS environments. Designed and developed a Bash-based one-click Kubernetes cluster provisioning system for cloud developers.</p>
+              <ul class="chips"><li>OpenShift</li><li>Kubernetes</li><li>AWS EKS</li><li>Docker</li><li>Helm</li><li>Bash</li></ul>
+            </div>
+          </li>
+          <li class="row">
+            <div class="row-meta">Jan. 2021 – Jun. 2024</div>
+            <div class="row-body">
+              <h3>High-throughput packet mirroring application</h3>
+              <p class="row-role">Samsung Electronics, Network Division · SRE &amp; Software Engineer</p>
+              <p>Developed a Linux application that mirrors and forwards up to 130,000 packets per second to target servers under constrained system resources.</p>
+              <ul class="chips"><li>Linux</li><li>Networking</li><li>High-performance I/O</li></ul>
+            </div>
+          </li>
+          <li class="row">
+            <div class="row-meta">Jan. 2019 – Dec. 2020</div>
+            <div class="row-body">
+              <h3>OS-level AI assistant</h3>
+              <p class="row-role">TmaxOS · Software &amp; Platform Engineer</p>
+              <p>Built model inference, data preprocessing, and system integration for a Siri-like AI assistant on TmaxOS, and designed the asynchronous application architecture for responsive interaction.</p>
+              <ul class="chips"><li>Model inference</li><li>Data preprocessing</li><li>Async architecture</li></ul>
+            </div>
+          </li>
+          <li class="row">
+            <div class="row-meta">Jan. 2019 – Dec. 2020</div>
+            <div class="row-body">
+              <h3>Kubernetes CI/CD and registry operators</h3>
+              <p class="row-role">TmaxCloud · Software &amp; Platform Engineer</p>
+              <p>Designed and developed Kubernetes CI/CD and registry operators for automated software delivery and deployed a private container image registry.</p>
+              <ul class="chips"><li>Kubernetes Operators</li><li>CI/CD</li><li>Container registry</li></ul>
             </div>
           </li>
         </ol>
@@ -119,12 +155,12 @@
         <article class="project-feature glow">
           <div class="project-media"><img src="./assets/images/thumb-ax-agent-platform.svg?v=20260915-align1" alt="AX Agent Platform architecture overview" width="800" height="500" loading="lazy"></div>
           <div class="project-body">
-            <div class="project-meta"><span>Jul. 2026 – Present</span><span>Samsung Electronics</span><span>Led a team of 9</span></div>
+            <div class="project-meta"><span>Jul.–Dec. 2026</span><span>Samsung Electronics</span><span>Platform / Applied AI</span></div>
             <h3>Internal AX Agent Platform</h3>
-            <p>Lead the design and operation of an AWS EKS platform with a team of nine, adapting an agent runtime to enterprise deployment standards. Developers can release AX applications, receive domains automatically, restrict access to authorized users, and consume an existing enterprise LLM Gateway API through the platform integration.</p>
+            <p>Led the design and operation of an AWS EKS platform, adapting an agent runtime to enterprise deployment standards. Developers can release AX applications, receive domains automatically, restrict access to authorized users, and consume an existing enterprise LLM Gateway API through the platform integration.</p>
             <button type="button" class="card-open" data-open="ax-agent-platform" aria-haspopup="dialog" aria-label="View details: Internal AX Agent Platform">View details<span aria-hidden="true">→</span></button>
             <dl class="case-facts">
-                <div><dt>Ownership</dt><dd>Led design and operation (team of 9, including myself)</dd></div>
+                <div><dt>Ownership</dt><dd>Led design and operation (since handed over)</dd></div>
                 <div><dt>Controls</dt><dd>Authentication, authorization, security, and governance</dd></div>
                 <div><dt>Stack</dt><dd>AWS EKS, Kubernetes, runtime and API integration</dd></div>
             </dl>
@@ -133,12 +169,12 @@
         <article class="project-feature glow">
           <div class="project-media"><img src="./assets/images/thumb-ai-serving-global.svg?v=20261113-kr" alt="B2C Generative AI Service: Korea &amp; UK Launch diagram" width="800" height="500" loading="lazy"></div>
           <div class="project-body">
-            <div class="project-meta"><span>Jan.–Jun. 2026</span><span>Samsung Electronics</span><span>Led a team of 3</span></div>
+            <div class="project-meta"><span>Jan.–Jun. 2026</span><span>Samsung Electronics</span><span>Korea &amp; UK</span></div>
             <h3>B2C Generative AI Service: Korea &amp; UK Launch</h3>
-            <p>Led operations of a Microsoft-collaborative, Azure-based consumer generative AI service with a team of three for five months, covering Korea and UK launch readiness, initial production operations, incident response, and stabilization.</p>
+            <p>Led operations of a Microsoft-collaborative, Azure-based consumer generative AI service for five months, covering Korea and UK launch readiness, initial production operations, incident response, and stabilization.</p>
             <button type="button" class="card-open" data-open="uk-rollout" aria-haspopup="dialog" aria-label="View details: B2C Generative AI Service: Korea &amp; UK Launch">View details<span aria-hidden="true">→</span></button>
             <dl class="case-facts">
-                <div><dt>Role</dt><dd>Led operations (team of 3, five months), launch readiness, incident response</dd></div>
+                <div><dt>Role</dt><dd>Led operations (five months), launch readiness, incident response</dd></div>
                 <div><dt>Partner</dt><dd>Microsoft</dd></div>
                 <div><dt>Tech</dt><dd>Azure, Kubernetes, SRE</dd></div>
             </dl>
@@ -147,12 +183,12 @@
         <article class="project-feature glow">
           <div class="project-media"><img src="./assets/images/thumb-enterprise-chatbot.svg?v=20260915-align1" alt="Enterprise AI chatbot platform overview" width="800" height="500" loading="lazy"></div>
           <div class="project-body">
-            <div class="project-meta"><span>2025</span><span>Samsung Research</span><span>Led a team of 4</span></div>
+            <div class="project-meta"><span>2025</span><span>Samsung Research</span><span>30,000 employees</span></div>
             <h3>Company-wide AI Chatbot Platform</h3>
-            <p>Led operations and DevOps for a company-wide AI chatbot serving 30,000 employees on internal Kubernetes clusters with a team of four for one year. Owned releases across development, staging, and production, connected them with security and operational requirements, and deployed the observability used for shared service visibility and operational diagnosis.</p>
+            <p>Led operations and DevOps for a company-wide AI chatbot serving 30,000 employees on internal Kubernetes clusters for one year. Owned releases across development, staging, and production, connected them with security and operational requirements, and deployed the observability used for shared service visibility and operational diagnosis.</p>
             <button type="button" class="card-open" data-open="chatbot-platform" aria-haspopup="dialog" aria-label="View details: Company-wide AI Chatbot Platform">View details<span aria-hidden="true">→</span></button>
             <dl class="case-facts">
-                <div><dt>Ownership</dt><dd>Led operations and DevOps (team of 4, one year)</dd></div>
+                <div><dt>Ownership</dt><dd>Led operations and DevOps (one year)</dd></div>
                 <div><dt>Scale</dt><dd>30,000 employees on internal Kubernetes clusters</dd></div>
                 <div><dt>Stack</dt><dd>Kubernetes, ArgoCD, Helm/Helmfile, GitHub Actions, OpenTelemetry</dd></div>
             </dl>
@@ -339,12 +375,12 @@
       <article class="detail">
         <div class="detail-media"><img src="./assets/images/thumb-ax-agent-platform.svg?v=20260915-align1" alt="AX Agent Platform architecture overview" width="800" height="500"></div>
         <div class="detail-text">
-          <div class="project-meta"><span>Jul. 2026 – Present</span><span>Samsung Electronics</span><span>Led a team of 9</span></div>
+          <div class="project-meta"><span>Jul.–Dec. 2026</span><span>Samsung Electronics</span><span>Platform / Applied AI</span></div>
           <h2 id="project-dialog-title">Internal AX Agent Platform</h2>
-          <p class="detail-lead">Since July 2026, have led the design and operation of an internal AX Agent Platform on AWS EKS with a team of nine (including myself), carrying the work from architecture and runtime adaptation through deployment and production operation. Translated enterprise deployment, access, security, and governance requirements into a self-service workflow where developers release AX applications, receive domains automatically, and restrict access to authorized users. The platform also enables applications to consume the existing enterprise LLM Gateway API through client-side compatibility and integration.</p>
+          <p class="detail-lead">From July 2026, led the design and operation of an internal AX Agent Platform on AWS EKS, since handed over to another owner, carrying the work from architecture and runtime adaptation through deployment and production operation. Translated enterprise deployment, access, security, and governance requirements into a self-service workflow where developers release AX applications, receive domains automatically, and restrict access to authorized users. The platform also enables applications to consume the existing enterprise LLM Gateway API through client-side compatibility and integration.</p>
           <dl class="detail-facts">
             <div><dt>Problem</dt><dd>Enable teams to deploy AX applications quickly while enforcing enterprise access control, security, and AI governance.</dd></div>
-            <div><dt>Role</dt><dd>Led a team of nine and owned end-to-end platform delivery from architecture and implementation through deployment and operation, including authentication, authorization, security, and internal governance.</dd></div>
+            <div><dt>Role</dt><dd>Led the work and owned end-to-end platform delivery from architecture and implementation through deployment and operation, including authentication, authorization, security, and internal governance.</dd></div>
             <div><dt>Engineering</dt><dd>AWS EKS, AX Agent runtime adaptation, automated domain provisioning, access control, policy enforcement, and client integration with the existing LLM Gateway.</dd></div>
             <div><dt>Outcome</dt><dd>Created a self-service path for governed AX application deployment with automatic domains and authorized-only access.</dd></div>
           </dl>
@@ -356,12 +392,12 @@
       <article class="detail">
         <div class="detail-media"><img src="./assets/images/thumb-enterprise-chatbot.svg?v=20260915-align1" alt="Enterprise AI chatbot platform overview" width="800" height="500"></div>
         <div class="detail-text">
-          <div class="project-meta"><span>2025</span><span>Samsung Research</span><span>Led a team of 4</span></div>
+          <div class="project-meta"><span>2025</span><span>Samsung Research</span><span>30,000 employees</span></div>
           <h2 id="project-dialog-title">Company-wide AI Chatbot Platform</h2>
-          <p class="detail-lead">Led operations and DevOps for a company-wide AI chatbot platform serving 30,000 employees on internal Kubernetes clusters, heading a team of four (including myself) for one year. Responsibilities covered end-to-end infrastructure, platform, and application operations while meeting internal security, authentication, and data protection standards.</p>
+          <p class="detail-lead">Led operations and DevOps for a company-wide AI chatbot platform serving 30,000 employees on internal Kubernetes clusters for one year. Responsibilities covered end-to-end infrastructure, platform, and application operations while meeting internal security, authentication, and data protection standards.</p>
           <dl class="detail-facts">
             <div><dt>Problem</dt><dd>Provide a reliable internal AI assistant platform for tens of thousands of employees.</dd></div>
-            <div><dt>Role</dt><dd>Led a team of four and owned platform and application reliability across development, staging, and production, connecting releases with security and operational requirements.</dd></div>
+            <div><dt>Role</dt><dd>Led and owned platform and application reliability across development, staging, and production, connecting releases with security and operational requirements.</dd></div>
             <div><dt>Engineering</dt><dd>Kubernetes operations, Helm/Helmfile IaC, AI service delivery, authentication, and data protection compliance.</dd></div>
             <div><dt>Outcome</dt><dd>Supported a company-wide AI service with production-grade operating standards.</dd></div>
           </dl>
@@ -407,12 +443,12 @@
       <article class="detail">
         <div class="detail-media"><img src="./assets/images/thumb-ai-serving-global.svg?v=20261113-kr" alt="B2C Generative AI Service: Korea &amp; UK Launch diagram" width="800" height="500"></div>
         <div class="detail-text">
-          <div class="project-meta"><span>Jan.–Jun. 2026</span><span>Samsung Electronics</span><span>Led a team of 3</span></div>
+          <div class="project-meta"><span>Jan.–Jun. 2026</span><span>Samsung Electronics</span><span>Korea &amp; UK</span></div>
           <h2 id="project-dialog-title">B2C Generative AI Service: Korea &amp; UK Launch</h2>
-          <p class="detail-lead">Collaborated with Microsoft on the Korea and UK launches of a B2C generative AI service on Azure. Between January and June 2026, I led operations with a team of three for five months, covering rollout readiness, initial production operations, incident response, and early service stabilization.</p>
+          <p class="detail-lead">Collaborated with Microsoft on the Korea and UK launches of a B2C generative AI service on Azure. Between January and June 2026, I led operations for five months, covering rollout readiness, initial production operations, incident response, and early service stabilization.</p>
           <dl class="detail-facts">
             <div><dt>Problem</dt><dd>Launch a consumer-facing generative AI service in Korea and the UK and stabilize its initial production operations.</dd></div>
-            <div><dt>Role</dt><dd>Led a team of three delivering platform/SRE responsibilities for Korea and UK launch readiness, initial production operations, incident response, and early stabilization.</dd></div>
+            <div><dt>Role</dt><dd>Led operations and delivered platform/SRE responsibilities for Korea and UK launch readiness, initial production operations, incident response, and early stabilization.</dd></div>
             <div><dt>Engineering</dt><dd>Azure and Kubernetes operations, rollout readiness, production stabilization, and incident response.</dd></div>
             <div><dt>Outcome</dt><dd>Delivered Korea and UK launch readiness and early production stabilization, completing the engagement in June 2026.</dd></div>
           </dl>

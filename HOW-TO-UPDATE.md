@@ -52,9 +52,10 @@ Use only verified claims. The currently supported evidence includes:
 - Authentication, authorization, security, and governance responsibility
 - Client integration with an existing enterprise LLM Gateway API
 - Korea and UK launch readiness, initial operation, incident response, and stabilization for a Microsoft-collaborative B2C generative AI service
-- Production reliability for an enterprise AI chatbot used by 30,000 employees; led its operations and DevOps with a team of four for one year
-- Led AX Agent Platform design and operation with a team of nine (from Jul. 2026)
-- Led operations of the Microsoft-collaborative B2C service with a team of three for five months
+- Production reliability for an enterprise AI chatbot used by 30,000 employees; led its operations and DevOps for one year (2025)
+- Led AX Agent Platform design and operation (Jul. - Dec. 2026, since handed over)
+- Led operations of the Microsoft-collaborative B2C service for five months
+- Do not state team sizes; the user asked to leave headcounts out of every public document
 - Tuning and performance improvement of the English-to-Korean translation model for Galaxy Z Fold6 live interpretation (Jul. 2024 - Jan. 2025)
 - A Linux application measured at up to 130,000 packets per second
 - Distributed CNN training research reporting up to 2.3x speedup
