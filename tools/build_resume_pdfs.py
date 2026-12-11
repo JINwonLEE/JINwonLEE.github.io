@@ -420,7 +420,7 @@ def english_experiences() -> tuple[Experience, ...]:
                 "Designed and delivered containerized applications with Docker, Helm, Kubernetes Operators, and AWS services including EKS, ECS, Route 53, RDS, and IAM.",
                 "Built and managed OpenShift, Kubernetes, and EKS environments for reliability, high availability, performance, and auto-scaling.",
                 "Designed and developed a Bash-based one-click Kubernetes cluster provisioning system for cloud developers.",
-                "**Data mirroring (Jan. 2021 - Jun. 2024):** Developed a Linux application that mirrors and forwards up to 130,000 packets per second under constrained system resources.",
+                "**Data mirroring (Jun. 2021 - Jun. 2024):** Developed a Linux application that mirrors and forwards up to 130,000 packets per second under constrained system resources.",
             ),
         ),
         Experience(
@@ -471,7 +471,7 @@ def korean_experiences() -> tuple[Experience, ...]:
                 "Docker, Helm, Kubernetes Operator와 AWS EKS, ECS, Route 53, RDS, IAM을 활용해 컨테이너 애플리케이션을 설계·전달했습니다.",
                 "신뢰성·고가용성·성능·오토스케일링을 고려한 OpenShift, Kubernetes, EKS 환경을 구축·관리했습니다.",
                 "Bash 기반 원클릭 Kubernetes 클러스터 프로비저닝 시스템을 설계·개발했습니다.",
-                "**데이터 미러링 (2021.01~2024.06):** 제한된 시스템 리소스에서 초당 최대 130,000개 패킷을 미러링·전달하는 Linux 애플리케이션을 개발했습니다.",
+                "**데이터 미러링 (2021.06~2024.06):** 제한된 시스템 리소스에서 초당 최대 130,000개 패킷을 미러링·전달하는 Linux 애플리케이션을 개발했습니다.",
             ),
         ),
         Experience(
@@ -529,7 +529,7 @@ CORE_PROJECTS_EN = (
     ),
     FOLD6_PROJECT,
     Project(
-        "High-throughput Packet Mirroring | Samsung Electronics Network Division, 2021 - 2024",
+        "Data Mirroring (High-throughput Packet Mirroring) | Samsung Electronics Network Division, Jun. 2021 - Jun. 2024",
         "Developed a Linux application that mirrors and forwards up to 130,000 packets per second under constrained system resources.",
     ),
     Project(
@@ -553,7 +553,7 @@ CORE_PROJECTS_KO = (
     ),
     FOLD6_PROJECT_KO,
     Project(
-        "고성능 패킷 미러링 | 삼성전자 네트워크사업부, 2021 - 2024",
+        "데이터 미러링 (고성능 패킷 미러링) | 삼성전자 네트워크사업부, 2021.06 - 2024.06",
         "제한된 시스템 리소스에서 초당 최대 130,000개 패킷을 미러링·전달하는 Linux 애플리케이션을 개발했습니다.",
     ),
     Project(
@@ -628,7 +628,7 @@ def variants() -> tuple[ResumeVariant, ...]:
                 CLUSTER_MONITORING_PROJECT,
                 OFFERNOW_PROJECT,
                 Project(
-                    "High-throughput Packet Mirroring",
+                    "Data Mirroring (High-throughput Packet Mirroring), Jun. 2021 - Jun. 2024",
                     "Developed a resource-aware Linux application measured at up to 130,000 packets per second.",
                 ),
                 Project(

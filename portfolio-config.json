@@ -292,9 +292,9 @@
       "featured": false
     },
     {
-      "title": "High-throughput Packet Mirroring Application",
+      "title": "Data Mirroring (High-throughput Packet Mirroring)",
       "category": "infrastructure",
-      "description": "Real-time packet mirroring application that forwarded up to 130,000 packets/sec under constrained resources.",
+      "description": "Jun. 2021 - Jun. 2024: real-time data mirroring application that forwarded up to 130,000 packets/sec under constrained resources.",
       "detailedDescription": "Developed an application that mirrors up to 130,000 packets per second in real time and forwards them to a target server within constrained system resources. This work emphasizes system-level performance, resource awareness, and reliable data movement.",
       "problem": "Network/application teams needed real-time packet forwarding under limited system resources.",
       "role": "Implemented the packet mirroring application and tuned it for resource-constrained operation.",

@@ -128,3 +128,4 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 ## Bold project titles | December 11
 
 - CV experience bullets that open with a project and period now draw that prefix in bold (`**title (period):**` in the builder; filled and stroked text, since the fonts have no bold face). The Network Division packet mirroring bullet is now titled `Data mirroring` / `데이터 미러링` with the full division window (2021.01-2024.06), because the user did not give a narrower period.
+- Update: the user gave the data mirroring period as 2021.06-2024.06 and confirmed the chatbot's one year. The project is now titled `Data Mirroring (High-throughput Packet Mirroring)` / `데이터 미러링 (고성능 패킷 미러링)` with that period on the website (experience row, card, details), every CV (experience bullet and project), and the portfolio configs.
