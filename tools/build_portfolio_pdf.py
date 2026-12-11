@@ -383,9 +383,9 @@ def build_pdf(lang: str) -> None:
     pdf.c.linkURL(PORTFOLIO_URL, (x + 7 * mm, y - 24 * mm, x + 72 * mm, y - 14 * mm), relative=0)
     y -= 46 * mm
     summary = (
-        "이 포트폴리오는 Agent App을 엔터프라이즈 요구사항에서 안정적인 프로덕션까지 전달하는 AI 플랫폼 엔지니어링 경험을 정리한 문서입니다. 프로젝트 리딩과 함께 팀원 평가, 팀원 채용 면접관 등 공식 인사관리도 맡았습니다. 각 프로젝트는 문제 상황, 담당 역할, 설계와 전달 포인트, 결과를 중심으로 구성했습니다."
+        "이 포트폴리오는 Agent App을 엔터프라이즈 요구사항에서 안정적인 프로덕션까지 전달하는 AI 플랫폼 엔지니어링 경험을 정리한 문서입니다. 각 프로젝트는 문제 상황, 담당 역할, 설계와 전달 포인트, 결과를 중심으로 구성했습니다."
         if is_ko
-        else "This portfolio summarizes the AI platform engineering work that takes enterprise and user-facing applications from requirements through implementation, rollout, and production stabilization, including formal people management such as team member evaluations and hiring interviews. Each project is organized around the problem context, my role, engineering and delivery focus, outcomes, and capability signals."
+        else "This portfolio summarizes the AI platform engineering work that takes enterprise and user-facing applications from requirements through implementation, rollout, and production stabilization. Each project is organized around the problem context, my role, engineering and delivery focus, outcomes, and capability signals."
     )
     pdf.paragraph(x, y, summary, 170 * mm, 11, 16, pdf.body)
     card_y = 65 * mm

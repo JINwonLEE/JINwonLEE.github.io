@@ -123,4 +123,4 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 
 ## People management | December 11
 
-- The user has done formal people management: evaluating team members and sitting on interview panels to hire members of their team. It is added as leadership experience in the About text of both pages, a third Profile line in every CV variant (and the Anthropic/NVIDIA application CVs), the portfolio PDF cover summary, and the config `about` summaries. It is not tied to a specific project or period because the user did not name one. No headcounts.
+- The user has done formal people management: evaluating team members and sitting on interview panels to hire members of their team. The user then said this was during the AX Agent Platform work, so it is attached to that entry only: the About sentence about the AX Agent Platform, the AX experience row, card, and details on both pages, the AX bullet and project in every CV, and the AX role in both configs (which feeds the portfolio PDF). The general Profile line and portfolio cover sentence were removed. No headcounts.

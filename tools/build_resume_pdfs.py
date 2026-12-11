@@ -360,7 +360,7 @@ def english_experiences() -> tuple[Experience, ...]:
             "Jan. 2026 - Present",
             "Seoul, South Korea",
             (
-                "AX Agent Platform (Jul. - Dec. 2026): Led design and operation of the internal AX Agent Platform on AWS EKS, adapting the agent runtime and deployment path to enterprise platform standards; since handed over.",
+                "AX Agent Platform (Jul. - Dec. 2026): Led design and operation of the internal AX Agent Platform on AWS EKS, adapting the agent runtime and deployment path to enterprise platform standards, and handled team member evaluations and hiring interviews; since handed over.",
                 "Implemented self-service AX application delivery with automatic domain issuance, authorized-only access, and platform controls for authentication, authorization, security, and governance.",
                 "Enabled AX applications to call the existing enterprise LLM Gateway API through platform-side client compatibility and runtime integration.",
                 "B2C generative AI service (Jan. - Jun. 2026): Led operations of a Microsoft-collaborative service for five months, covering Korea and UK launch readiness, initial production operations, incident response, and stabilization.",
@@ -411,7 +411,7 @@ def korean_experiences() -> tuple[Experience, ...]:
             "2026.01 - 현재",
             "서울, 대한민국",
             (
-                "AX Agent Platform (2026.07~12): AWS EKS 기반 사내 AX Agent Platform의 설계·운영을 리딩하며 에이전트 런타임과 배포 경로를 사내 플랫폼 표준에 맞게 조정했고, 현재는 인계했습니다.",
+                "AX Agent Platform (2026.07~12): AWS EKS 기반 사내 AX Agent Platform의 설계·운영을 리딩하며 에이전트 런타임과 배포 경로를 사내 플랫폼 표준에 맞게 조정했고, 팀원 평가와 팀원 채용 면접 등 인사관리를 맡았습니다(현재 인계).",
                 "도메인 자동 발급과 인가된 사용자 전용 접근을 포함한 AX App 셀프서비스 배포 흐름을 구현하고 인증·인가·보안·거버넌스 통제를 담당했습니다.",
                 "AX App이 기존 사내 LLM Gateway API를 호출할 수 있도록 플랫폼 측 클라이언트 호환성과 런타임 연동을 제공했습니다.",
                 "B2C 생성형 AI 서비스 (2026.01~06): Microsoft와 협업한 서비스의 운영을 5개월간 리딩하며 한국·UK 출시 준비, 초기 운영, 장애 대응 및 안정화를 수행했습니다.",
@@ -484,7 +484,7 @@ FOLD6_PROJECT_KO = Project(
 CORE_PROJECTS_EN = (
     Project(
         "Internal AX Agent Platform | Samsung Electronics, Jul. - Dec. 2026",
-        "Led design and operation of the AX Agent Platform on AWS EKS with runtime adaptation, automatic domains, authorized-only access, and integration with an existing enterprise LLM Gateway API.",
+        "Led design and operation of the AX Agent Platform on AWS EKS with runtime adaptation, automatic domains, authorized-only access, and integration with an existing enterprise LLM Gateway API, including team member evaluations and hiring interviews.",
     ),
     Project(
         "B2C Generative AI Service, Korea & UK | Samsung Electronics, Jan. - Jun. 2026",
@@ -508,7 +508,7 @@ CORE_PROJECTS_EN = (
 CORE_PROJECTS_KO = (
     Project(
         "사내 AX Agent Platform | 삼성전자, 2026.07 - 12",
-        "설계·운영을 리딩했습니다. 런타임 조정, 도메인 자동 발급, 인가된 사용자 전용 접근 및 기존 사내 LLM Gateway API 연동을 제공하는 AX Agent Platform을 AWS EKS 기반으로 구축했습니다.",
+        "설계·운영을 리딩하며 팀원 평가와 채용 면접도 맡았습니다. 런타임 조정, 도메인 자동 발급, 인가된 사용자 전용 접근 및 기존 사내 LLM Gateway API 연동을 제공하는 AX Agent Platform을 AWS EKS 기반으로 구축했습니다.",
     ),
     Project(
         "B2C 생성형 AI 서비스 한국·UK 출시 | 삼성전자, 2026.01 - 06",
@@ -547,7 +547,6 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production.",
                 "Builds and operates systems across agent runtime integration, delivery automation, access control, observability, incident response, and production stabilization.",
-                "Leads projects end to end and has taken on formal people management, including team member evaluations and interviewing candidates for the team.",
             ),
             evidence=(
                 "Led design and operation of the AX Agent Platform on AWS EKS",
@@ -575,7 +574,6 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "Platform and site reliability engineer with about eight years of experience building and operating cloud-native application platforms across AWS EKS, Azure, Kubernetes, and OpenShift.",
                 "Combines platform software, release automation, observability, access control, and incident response to move services into reliable production operation.",
-                "Leads projects end to end and has taken on formal people management, including team member evaluations and interviewing candidates for the team.",
             ),
             evidence=(
                 "AWS EKS agent platform with automated domains and authorized-only access",
@@ -614,7 +612,6 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "Applied AI and platform engineer with about eight years of experience turning enterprise requirements into production systems, including agent application delivery, model integration, access control, rollout, and reliability engineering.",
                 "Builds hands-on across Python application logic, cloud-native runtime integration, security controls, rollout, and production operations.",
-                "Leads projects end to end and has taken on formal people management, including team member evaluations and interviewing candidates for the team.",
             ),
             evidence=(
                 "Governed AX application delivery with existing enterprise LLM Gateway integration",
@@ -653,7 +650,6 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "약 8년 동안 거버넌스형 Agent App, 클라우드 플랫폼 및 사용자 대상 서비스를 프로덕션까지 전달해 온 AI 플랫폼 엔지니어입니다.",
                 "Agent 런타임 연동, 배포 자동화, 접근 제어, 관측, 장애 대응 및 프로덕션 안정화를 설계부터 운영까지 직접 이어갑니다.",
-                "프로젝트 리딩과 함께 팀원 평가, 팀원 채용 면접관 등 공식 인사관리를 맡았습니다.",
             ),
             evidence=(
                 "AWS EKS 기반 사내 AX Agent Platform 설계·운영 리딩",
