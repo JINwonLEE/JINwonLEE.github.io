@@ -120,3 +120,7 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 - The website Experience section is now one row per project and period, newest first: AX Agent Platform (2026.07-12), Microsoft-collaborative B2C service (2026.01-06), company AI chatbot (2025.01-12), Galaxy Z Fold6 translation model (2024.07-2025.01), Network Division cloud platforms and Kubernetes automation, Network Division packet mirroring (2021.01-2024.06), TmaxOS AI assistant, TmaxCloud Kubernetes operators (2019.01-2020.12). The chatbot's 2025.01-12 window is inferred from "one year" ending with the Samsung Research tenure.
 - "Microsoft-collaborative B2C generative AI service" is bold in the About paragraph of both pages.
 - CV experience bullets now start with the project name and its period, in the same order.
+
+## People management | December 11
+
+- The user has done formal people management: evaluating team members and sitting on interview panels to hire members of their team. It is added as leadership experience in the About text of both pages, a third Profile line in every CV variant (and the Anthropic/NVIDIA application CVs), the portfolio PDF cover summary, and the config `about` summaries. It is not tied to a specific project or period because the user did not name one. No headcounts.

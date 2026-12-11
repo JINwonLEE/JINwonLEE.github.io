@@ -547,6 +547,7 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production.",
                 "Builds and operates systems across agent runtime integration, delivery automation, access control, observability, incident response, and production stabilization.",
+                "Leads projects end to end and has taken on formal people management, including team member evaluations and interviewing candidates for the team.",
             ),
             evidence=(
                 "Led design and operation of the AX Agent Platform on AWS EKS",
@@ -574,6 +575,7 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "Platform and site reliability engineer with about eight years of experience building and operating cloud-native application platforms across AWS EKS, Azure, Kubernetes, and OpenShift.",
                 "Combines platform software, release automation, observability, access control, and incident response to move services into reliable production operation.",
+                "Leads projects end to end and has taken on formal people management, including team member evaluations and interviewing candidates for the team.",
             ),
             evidence=(
                 "AWS EKS agent platform with automated domains and authorized-only access",
@@ -612,6 +614,7 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "Applied AI and platform engineer with about eight years of experience turning enterprise requirements into production systems, including agent application delivery, model integration, access control, rollout, and reliability engineering.",
                 "Builds hands-on across Python application logic, cloud-native runtime integration, security controls, rollout, and production operations.",
+                "Leads projects end to end and has taken on formal people management, including team member evaluations and interviewing candidates for the team.",
             ),
             evidence=(
                 "Governed AX application delivery with existing enterprise LLM Gateway integration",
@@ -650,6 +653,7 @@ def variants() -> tuple[ResumeVariant, ...]:
             summary=(
                 "약 8년 동안 거버넌스형 Agent App, 클라우드 플랫폼 및 사용자 대상 서비스를 프로덕션까지 전달해 온 AI 플랫폼 엔지니어입니다.",
                 "Agent 런타임 연동, 배포 자동화, 접근 제어, 관측, 장애 대응 및 프로덕션 안정화를 설계부터 운영까지 직접 이어갑니다.",
+                "프로젝트 리딩과 함께 팀원 평가, 팀원 채용 면접관 등 공식 인사관리를 맡았습니다.",
             ),
             evidence=(
                 "AWS EKS 기반 사내 AX Agent Platform 설계·운영 리딩",
