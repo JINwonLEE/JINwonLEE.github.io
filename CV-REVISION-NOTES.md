@@ -101,3 +101,14 @@ The user clarified that their contribution to evaluation work was limited. Evalu
 - Unmeasured availability, latency, cost, MTTR, adoption, or deployment-time metrics
 - General claims of customer leadership that are not tied to a verified engagement
 - Production-use claims for the public reference project
+
+## December additions | December 11
+
+Source: the user's message of 2026-12-11. Four items were added and merged with the entries they overlap.
+
+- **Galaxy Z Fold6 live interpretation** (`갤럭시 Z Fold6 동시통역`), Samsung Research, 2024.07-2025.01: owned tuning and performance improvement of the English-to-Korean translation model. It replaces the standalone `LLM Evaluation Contribution` project in both configs; the earlier "contributed to LLM evaluation work for machine translation" sentence now sits inside this project's detail text, and the separate "additional experience" line was removed from the website and portfolio PDFs. It is a sixth core project (website feature card, portfolio case 04, CV `Selected Engineering Work`). Do not add quality metrics, model names, or on-device claims without a new source.
+- **Company-wide AI chatbot**: now described as leading operations and DevOps with a team of four (including the user) for one year. With the Fold6 work taking 2024.07-2025.01, the chatbot period is shown as 2025. The Samsung Research employment window (2024.07-2025.12) is unchanged.
+- **AX Agent Platform**: now described as leading design and operation with a team of nine (including the user), about six months, from 2026.07.
+- **Microsoft-collaborative B2C service**: now described as leading operations with a team of three for five months. The 2026.01-06 window is unchanged.
+- Footer and dated filenames moved to December 2026; November dated URLs serve the latest content.
+- These PDFs were built in a cloud container with `PDF_FONT_PATH` set to WenQuanYi Zen Hei, because neither Arial Unicode nor Noto Sans KR was available there. Rebuilding on macOS uses Arial Unicode automatically.
