@@ -124,3 +124,7 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 ## People management | December 11
 
 - The user has done formal people management: evaluating team members and sitting on interview panels to hire members of their team. The user then said this was during the AX Agent Platform work, so it is attached to that entry only: the About sentence about the AX Agent Platform, the AX experience row, card, and details on both pages, the AX bullet and project in every CV, and the AX role in both configs (which feeds the portfolio PDF). The general Profile line and portfolio cover sentence were removed. No headcounts.
+
+## Bold project titles | December 11
+
+- CV experience bullets that open with a project and period now draw that prefix in bold (`**title (period):**` in the builder; filled and stroked text, since the fonts have no bold face). The Network Division packet mirroring bullet is now titled `Data mirroring` / `데이터 미러링` with the full division window (2021.01-2024.06), because the user did not give a narrower period.
