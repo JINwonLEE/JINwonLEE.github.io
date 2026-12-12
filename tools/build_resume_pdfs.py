@@ -576,9 +576,9 @@ def variants() -> tuple[ResumeVariant, ...]:
             filename="Jinwon-Lee-CV-Master-2026-12.pdf",
             root_filename="CV-Eng.pdf",
             language="en",
-            professional_title="AI Platform Engineer",
+            professional_title="Platform & Infra Engineer",
             summary=(
-                "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production.",
+                "Platform and infrastructure engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production.",
                 "Builds and operates systems across agent runtime integration, delivery automation, access control, observability, incident response, and production stabilization.",
             ),
             evidence=(
@@ -679,9 +679,9 @@ def variants() -> tuple[ResumeVariant, ...]:
             filename="Jinwon-Lee-CV-Kor-2026-12.pdf",
             root_filename="CV-Kor.pdf",
             language="ko",
-            professional_title="AI 플랫폼 엔지니어",
+            professional_title="플랫폼·인프라 엔지니어",
             summary=(
-                "약 8년 동안 거버넌스형 Agent App, 클라우드 플랫폼 및 사용자 대상 서비스를 프로덕션까지 전달해 온 AI 플랫폼 엔지니어입니다.",
+                "약 8년 동안 거버넌스형 Agent App, 클라우드 플랫폼 및 사용자 대상 서비스를 프로덕션까지 전달해 온 플랫폼·인프라 엔지니어입니다.",
                 "Agent 런타임 연동, 배포 자동화, 접근 제어, 관측, 장애 대응 및 프로덕션 안정화를 설계부터 운영까지 직접 이어갑니다.",
             ),
             evidence=(

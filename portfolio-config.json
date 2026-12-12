@@ -1,13 +1,13 @@
 {
   "personal": {
     "name": "Jinwon Lee",
-    "title": "AI Platform Engineer",
+    "title": "Platform & Infra Engineer",
     "motto": "Build it first, then think it through.",
     "email": "dlwlsdnjsehs1993@gmail.com",
     "phone": "+82 10-2422-1429",
     "location": "Seoul, South Korea",
     "avatar": "./assets/images/profile-photo.jpg",
-    "cv_file": "./CV-Eng.pdf?v=20261212-2"
+    "cv_file": "./CV-Eng.pdf?v=20261212-3"
   },
 
   "social": {
@@ -17,7 +17,7 @@
 
   "about": {
     "summary": [
-      "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production. At Samsung Electronics, I designed and operated an internal AX Agent Platform on AWS EKS, and before that operated a Microsoft-collaborative B2C generative AI service on Azure through its Korea and UK launches and early production stabilization.",
+      "Platform and infrastructure engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production. At Samsung Electronics, I designed and operated an internal AX Agent Platform on AWS EKS, and before that operated a Microsoft-collaborative B2C generative AI service on Azure through its Korea and UK launches and early production stabilization.",
       "Hands-on with Python, Kubernetes, cloud-native architecture, agent runtime and API integration, delivery automation, observability, authentication and authorization, and incident response. I carry work from architecture and implementation through enterprise integration, rollout, and production operation."
     ]
   },
