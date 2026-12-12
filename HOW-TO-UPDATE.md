@@ -18,11 +18,11 @@ The website is intentionally static and does not fetch the JSON configs. When ca
 
 Keep the shared website position broad enough for both role families:
 
-`AI Platform Engineer`
+`Platform & Infra Engineer` (Korean CV: `플랫폼·인프라 엔지니어`)
 
 Use the role-specific CVs for application emphasis:
 
-- `CV-Eng.pdf`: AI platform and reliability master CV
+- `CV-Eng.pdf`: platform and infrastructure master CV
 - `CV-Platform-SRE.pdf`: platform and reliability emphasis
 - `CV-Applied-AI.pdf`: Applied AI and AI application emphasis
 - `CV-Kor.pdf`: Korean master CV

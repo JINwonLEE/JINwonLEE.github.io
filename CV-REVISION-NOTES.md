@@ -4,7 +4,7 @@
 
 The shared portfolio position is:
 
-`AI Platform Engineer` (changed from `AI Platform & Reliability Engineer` on November 15)
+`Platform & Infra Engineer` (changed from `AI Platform Engineer` on December 12; earlier `AI Platform & Reliability Engineer`)
 
 This preserves the strongest verified career signal, production platform engineering, while making direct Applied AI work easier to inspect.
 
@@ -134,3 +134,10 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 
 - The user asked that the word "리딩" not appear on either site, the CVs, or the portfolio. Korean now uses "주도" (and "책임" for reliability); English "Led" became "Owned" (design and operation) or "Ran" (operations, DevOps). Do not reintroduce "리딩" or "Led"/"leading" for these entries.
 - Follow-up (December 12): the user also asked to drop "주도" and the English "Owned"/"Ran", and said no leadership verb is needed. Korean now uses plain "담당"/"맡다" and section titles without a verb (e.g. "AX Agent Platform 설계·운영"); English uses "Designed and operated", "Operated", "Handled", or a noun phrase. The `Ownership` label in English case facts is now `Scope`. Do not reintroduce 리딩, 주도, 총괄, Led, Owned, Ran, or Headed.
+
+## December 12: title change
+
+- The user asked for the title `Platform & Infra Engineer`. It replaces `AI Platform Engineer` in the website title, og:title and headline (Korean and English), the English meta description, both portfolio configs, the English and Korean CVs (`플랫폼·인프라 엔지니어` in Korean), the Anthropic and NVIDIA role CVs, and the portfolio PDF cover.
+- Profile summaries now open with `Platform and infrastructure engineer…` / `…플랫폼·인프라 엔지니어입니다`.
+- Past employment role lines such as `SRE / AI Platform Engineer` stay, because they describe the job held at the time.
+- The Platform-SRE and Applied-AI variants keep their own titles.
