@@ -7,7 +7,7 @@
     "phone": "+82 10-2422-1429",
     "location": "Seoul, South Korea",
     "avatar": "./assets/images/profile-photo.jpg",
-    "cv_file": "./CV-Eng.pdf?v=20261211-1"
+    "cv_file": "./CV-Eng.pdf?v=20261212-1"
   },
 
   "social": {
@@ -17,7 +17,7 @@
 
   "about": {
     "summary": [
-      "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production. At Samsung Electronics, I led the design and operation of an internal AX Agent Platform on AWS EKS, and before that led operations of a Microsoft-collaborative B2C generative AI service on Azure through its Korea and UK launches and early production stabilization.",
+      "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production. At Samsung Electronics, I owned the design and operation of an internal AX Agent Platform on AWS EKS, and before that ran operations of a Microsoft-collaborative B2C generative AI service on Azure through its Korea and UK launches and early production stabilization.",
       "Hands-on with Python, Kubernetes, cloud-native architecture, agent runtime and API integration, delivery automation, observability, authentication and authorization, and incident response. I carry work from architecture and implementation through enterprise integration, rollout, and production operation."
     ]
   },
@@ -52,10 +52,10 @@
       "period": "2026 — Present",
       "location": "Seoul, S.Korea",
       "highlights": [
-        "AX Agent Platform | Jul. 2026 - Dec. 2026: Led design and operation of an internal platform on AWS EKS, adapting the agent runtime and deployment environment to enterprise platform standards, handling team member evaluations and hiring interviews; since handed over",
+        "AX Agent Platform | Jul. 2026 - Dec. 2026: Owned design and operation of an internal platform on AWS EKS, adapting the agent runtime and deployment environment to enterprise platform standards, handling team member evaluations and hiring interviews; since handed over",
         "Implemented a self-service application delivery workflow with automatic domain provisioning, authorized-only access, and consistent authentication, authorization, security, and governance controls",
         "Enabled deployed AX applications to use the existing enterprise LLM Gateway API through platform-side client compatibility and runtime integration",
-        "B2C Generative AI Service (Korea & UK) | Jan. 2026 - Jun. 2026: Led operations for five months in collaboration with Microsoft, covering Korea and UK launch readiness, initial production operations, incident response, and early stabilization for an Azure-based consumer service"
+        "B2C Generative AI Service (Korea & UK) | Jan. 2026 - Jun. 2026: Ran operations for five months in collaboration with Microsoft, covering Korea and UK launch readiness, initial production operations, incident response, and early stabilization for an Azure-based consumer service"
       ]
     },
     {
@@ -64,7 +64,7 @@
       "period": "2024 — 2025",
       "location": "Seoul, S.Korea",
       "highlights": [
-        "Company-wide AI Chatbot | 2025: Led operations and DevOps for one year for a chatbot used by 30,000 employees on internal Kubernetes clusters",
+        "Company-wide AI Chatbot | 2025: Ran operations and DevOps for one year for a chatbot used by 30,000 employees on internal Kubernetes clusters",
         "Galaxy Z Fold6 Live Interpretation | Jul. 2024 - Jan. 2025: Owned tuning and performance improvement of the English-to-Korean translation model",
         "Owned production delivery across development, staging, and production environments, connecting application releases with security and operational requirements",
         "Built fully automated CI/CD pipelines with Docker, Kubernetes, GitHub Actions, and ArgoCD",
@@ -183,9 +183,9 @@
       "title": "Internal AX Agent Platform",
       "category": "infrastructure",
       "description": "Internal AX Agent Platform on AWS EKS with automated domains, access control, governance, and LLM Gateway integration.",
-      "detailedDescription": "From July 2026, led the design and operation of an internal AX Agent Platform on AWS EKS, since handed over to another owner, carrying the work from architecture and runtime adaptation through deployment and production operation. Translated enterprise deployment, access, security, and governance requirements into a self-service workflow where developers release AX applications, receive domains automatically, and restrict access to authorized users. The platform also enables applications to consume the existing enterprise LLM Gateway API through client-side compatibility and integration.",
+      "detailedDescription": "From July 2026, owned the design and operation of an internal AX Agent Platform on AWS EKS, since handed over to another owner, carrying the work from architecture and runtime adaptation through deployment and production operation. Translated enterprise deployment, access, security, and governance requirements into a self-service workflow where developers release AX applications, receive domains automatically, and restrict access to authorized users. The platform also enables applications to consume the existing enterprise LLM Gateway API through client-side compatibility and integration.",
       "problem": "Enable teams to deploy AX applications quickly while enforcing enterprise access control, security, and AI governance.",
-      "role": "Led the work, including team member evaluations and hiring interviews, and owned end-to-end platform delivery from architecture and implementation through deployment and operation, including authentication, authorization, security, and internal governance.",
+      "role": "Owned the work, including team member evaluations and hiring interviews, and owned end-to-end platform delivery from architecture and implementation through deployment and operation, including authentication, authorization, security, and internal governance.",
       "engineering": "AWS EKS, AX Agent runtime adaptation, automated domain provisioning, access control, policy enforcement, and client integration with the existing LLM Gateway.",
       "outcome": "Created a self-service path for governed AX application deployment with automatic domains and authorized-only access.",
       "relevance": "Demonstrates end-to-end enterprise application platform delivery across requirements, architecture, runtime compatibility, deployment automation, security, governance, and LLM integration.",
@@ -199,9 +199,9 @@
       "title": "B2C Generative AI Service (Korea & UK)",
       "category": "infrastructure",
       "description": "Microsoft Azure-based B2C generative AI service launched in Korea and the UK with initial production operations and incident response.",
-      "detailedDescription": "Collaborated with Microsoft on the Korea and UK launches of a B2C generative AI service on Azure. Between January and June 2026, I led operations for five months, covering rollout readiness, initial production operations, incident response, and early service stabilization.",
+      "detailedDescription": "Collaborated with Microsoft on the Korea and UK launches of a B2C generative AI service on Azure. Between January and June 2026, I ran operations for five months, covering rollout readiness, initial production operations, incident response, and early service stabilization.",
       "problem": "Launch a consumer-facing generative AI service in Korea and the UK and stabilize its initial production operations.",
-      "role": "Led operations and delivered platform/SRE responsibilities for Korea and UK launch readiness, initial production operations, incident response, and early stabilization.",
+      "role": "Ran operations and delivered platform/SRE responsibilities for Korea and UK launch readiness, initial production operations, incident response, and early stabilization.",
       "engineering": "Azure and Kubernetes operations, rollout readiness, production stabilization, and incident response.",
       "outcome": "Delivered Korea and UK launch readiness and early production stabilization, completing the engagement in June 2026.",
       "relevance": "Shows hands-on delivery experience for an international consumer application rollout and its transition into stable production operation.",
@@ -215,9 +215,9 @@
       "title": "Company-wide AI Chatbot Platform (30K Users)",
       "category": "infrastructure",
       "description": "Enterprise AI chatbot platform serving 30,000 employees with Kubernetes-based application delivery, reliability, and data protection.",
-      "detailedDescription": "Led operations and DevOps for a company-wide AI chatbot platform serving 30,000 employees on internal Kubernetes clusters for one year. Responsibilities covered end-to-end infrastructure, platform, and application operations while meeting internal security, authentication, and data protection standards.",
+      "detailedDescription": "Ran operations and DevOps for a company-wide AI chatbot platform serving 30,000 employees on internal Kubernetes clusters for one year. Responsibilities covered end-to-end infrastructure, platform, and application operations while meeting internal security, authentication, and data protection standards.",
       "problem": "Provide a reliable internal AI assistant platform for tens of thousands of employees.",
-      "role": "Led and owned platform and application reliability across development, staging, and production, connecting releases with security and operational requirements.",
+      "role": "Owned platform and application reliability across development, staging, and production, connecting releases with security and operational requirements.",
       "engineering": "Kubernetes operations, Helm/Helmfile IaC, AI service delivery, authentication, and data protection compliance.",
       "outcome": "Supported a company-wide AI service with production-grade operating standards.",
       "relevance": "Shows enterprise application delivery and production ownership for a large internal user base.",
