@@ -17,8 +17,8 @@ from reportlab.pdfgen import canvas
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUTPUT_DIR = os.path.join(ROOT, "output", "pdf")
 OUTPUTS = {
-    "ko": os.path.join(OUTPUT_DIR, "Jinwon-Lee-Portfolio-Kor-2026-11.pdf"),
-    "en": os.path.join(OUTPUT_DIR, "Jinwon-Lee-Portfolio-Eng-2026-11.pdf"),
+    "ko": os.path.join(OUTPUT_DIR, "Jinwon-Lee-Portfolio-Kor-2026-12.pdf"),
+    "en": os.path.join(OUTPUT_DIR, "Jinwon-Lee-Portfolio-Eng-2026-12.pdf"),
 }
 CONFIGS = {
     "ko": os.path.join(ROOT, "portfolio-config-ko.json"),
@@ -33,8 +33,8 @@ FONT_PATHS = (
 )
 FONT_PATH = next(path for path in FONT_PATHS if path and os.path.exists(path))
 LEGACY_FILENAMES = {
-    "ko": ("Jinwon-Lee-Portfolio-Kor-2026-08.pdf", "Jinwon-Lee-Portfolio-Kor-2026-08-v2.pdf", "Jinwon-Lee-Portfolio-Kor-2026-08-v3.pdf", "Jinwon-Lee-Portfolio-Kor-2026-09.pdf"),
-    "en": ("Jinwon-Lee-Portfolio-Eng-2026-08.pdf", "Jinwon-Lee-Portfolio-Eng-2026-08-v2.pdf", "Jinwon-Lee-Portfolio-Eng-2026-08-v3.pdf", "Jinwon-Lee-Portfolio-Eng-2026-09.pdf"),
+    "ko": ("Jinwon-Lee-Portfolio-Kor-2026-08.pdf", "Jinwon-Lee-Portfolio-Kor-2026-08-v2.pdf", "Jinwon-Lee-Portfolio-Kor-2026-08-v3.pdf", "Jinwon-Lee-Portfolio-Kor-2026-09.pdf", "Jinwon-Lee-Portfolio-Kor-2026-11.pdf"),
+    "en": ("Jinwon-Lee-Portfolio-Eng-2026-08.pdf", "Jinwon-Lee-Portfolio-Eng-2026-08-v2.pdf", "Jinwon-Lee-Portfolio-Eng-2026-08-v3.pdf", "Jinwon-Lee-Portfolio-Eng-2026-09.pdf", "Jinwon-Lee-Portfolio-Eng-2026-11.pdf"),
 }
 
 FONT = "ArialUnicode"
@@ -212,6 +212,8 @@ class PortfolioPDF:
 
     def diagram_labels(self, project: Project) -> Sequence[str]:
         title = project.title
+        if "Fold6" in title:
+            return ["English\nSpeech", "EN→KO\nModel tuning", "Korean\nLive output"]
         if "OfferNow" in title:
             return ["CV\nPDF/DOCX", "Evidence\nProfile", "Official\nPostings"]
         if "LLM-Assisted Cluster" in title or "LLM 기반 클러스터" in title:
@@ -240,6 +242,10 @@ class PortfolioPDF:
 
     def capability_point(self, project: Project) -> str:
         title = project.title
+        if "Fold6" in title:
+            if self.lang == "en":
+                return "Hands-on model work on a shipped consumer AI feature: tuning and improving an English-to-Korean translation model."
+            return "출시된 소비자 AI 기능의 영한 번역 모델을 직접 튜닝하고 성능을 개선한 모델 작업 경험입니다."
         if self.lang == "en":
             if "OfferNow" in title:
                 return "Builds a full AI product end to end, from data collection and privacy controls to LLM integration, cost limits, and deployment."
@@ -404,13 +410,14 @@ def build_pdf(lang: str) -> None:
         pdf.capability_card(x + i * (card_w + gap), card_y, card_w, 30 * mm, title, body, accent)
 
     # Project pages, two cards per page
-    accents = [pdf.blue, pdf.green, pdf.blue, pdf.green, pdf.purple, pdf.accent, pdf.blue, pdf.green, pdf.purple, pdf.green, pdf.blue]
+    accents = [pdf.blue, pdf.green, pdf.blue, pdf.purple, pdf.green, pdf.purple, pdf.accent, pdf.blue, pdf.green, pdf.purple, pdf.green, pdf.blue]
     preferred_titles = (
         [
             "사내 AX Agent Platform",
             "B2C 생성형 AI 서비스 (한국·UK)",
             "전사 AI 챗봇 플랫폼 (약 3만 사용자)",
-            "고성능 패킷 미러링 애플리케이션",
+            "갤럭시 Z Fold6 동시통역 영한 번역 모델",
+            "데이터 미러링 (고성능 패킷 미러링)",
             "TmaxOS 기반 Siri형 AI 어시스턴트",
             "오퍼나우 (OfferNow)",
             "LLM 기반 클러스터 모니터링",
@@ -424,7 +431,8 @@ def build_pdf(lang: str) -> None:
             "Internal AX Agent Platform",
             "B2C Generative AI Service (Korea & UK)",
             "Company-wide AI Chatbot Platform (30K Users)",
-            "High-throughput Packet Mirroring Application",
+            "Galaxy Z Fold6 Live Interpretation: EN→KO Translation Model",
+            "Data Mirroring (High-throughput Packet Mirroring)",
             "Siri-like AI Assistant on TmaxOS",
             "OfferNow",
             "LLM-Assisted Cluster Monitoring",
@@ -485,18 +493,6 @@ def build_pdf(lang: str) -> None:
     for pub in data["publications"]:
         line = f"{pub['title']} — {pub['venue']} ({pub['year']})"
         y = pdf.bullet(pdf.left, y, line, pdf.usable, 8.4, 11.5)
-    y -= 8
-    y = pdf.paragraph(
-        pdf.left,
-        y,
-        "추가 경험: 기계 번역을 위한 LLM 평가 작업에 참여했습니다."
-        if is_ko
-        else "Additional experience: contributed to LLM evaluation work for machine translation.",
-        pdf.usable,
-        8.4,
-        11.5,
-        pdf.muted,
-    )
     y -= 8
     pdf.paragraph(
         pdf.left,

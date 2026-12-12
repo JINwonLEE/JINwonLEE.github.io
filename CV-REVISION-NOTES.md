@@ -101,3 +101,31 @@ The user clarified that their contribution to evaluation work was limited. Evalu
 - Unmeasured availability, latency, cost, MTTR, adoption, or deployment-time metrics
 - General claims of customer leadership that are not tied to a verified engagement
 - Production-use claims for the public reference project
+
+## December additions | December 11
+
+Source: the user's message of 2026-12-11. Four items were added and merged with the entries they overlap.
+
+- **Galaxy Z Fold6 live interpretation** (`갤럭시 Z Fold6 동시통역`), Samsung Research, 2024.07-2025.01: owned tuning and performance improvement of the English-to-Korean translation model. It replaces the standalone `LLM Evaluation Contribution` project in both configs; the earlier "contributed to LLM evaluation work for machine translation" sentence now sits inside this project's detail text, and the separate "additional experience" line was removed from the website and portfolio PDFs. It is a sixth core project (website feature card, portfolio case 04, CV `Selected Engineering Work`). Do not add quality metrics, model names, or on-device claims without a new source.
+- **Company-wide AI chatbot**: now described as leading operations and DevOps for one year. With the Fold6 work taking 2024.07-2025.01, the chatbot period is shown as 2025. The Samsung Research employment window (2024.07-2025.12) is unchanged.
+- **AX Agent Platform**: now described as leading design and operation, about six months, from 2026.07.
+- **Microsoft-collaborative B2C service**: now described as leading operations for five months. The 2026.01-06 window is unchanged.
+- Footer and dated filenames moved to December 2026; November dated URLs serve the latest content.
+- These PDFs were built in a cloud container with `PDF_FONT_PATH` set to WenQuanYi Zen Hei, because neither Arial Unicode nor Noto Sans KR was available there. Rebuilding on macOS uses Arial Unicode automatically.
+
+## Experience layout and team sizes | December 11 (later)
+
+- The user asked not to state team sizes anywhere (website, CVs, portfolio). All headcounts were removed; "led" wording and durations stay.
+- The user has handed the AX Agent Platform over to someone else. It is written in the past tense and dated 2026.07-2026.12 (about six months from July; the exact handover month was not given). Employment at the AX Development Group is still shown as current.
+- The website Experience section is now one row per project and period, newest first: AX Agent Platform (2026.07-12), Microsoft-collaborative B2C service (2026.01-06), company AI chatbot (2025.01-12), Galaxy Z Fold6 translation model (2024.07-2025.01), Network Division cloud platforms and Kubernetes automation, Network Division packet mirroring (2021.01-2024.06), TmaxOS AI assistant, TmaxCloud Kubernetes operators (2019.01-2020.12). The chatbot's 2025.01-12 window is inferred from "one year" ending with the Samsung Research tenure.
+- "Microsoft-collaborative B2C generative AI service" is bold in the About paragraph of both pages.
+- CV experience bullets now start with the project name and its period, in the same order.
+
+## People management | December 11
+
+- The user has done formal people management: evaluating team members and sitting on interview panels to hire members of their team. The user then said this was during the AX Agent Platform work, so it is attached to that entry only: the About sentence about the AX Agent Platform, the AX experience row, card, and details on both pages, the AX bullet and project in every CV, and the AX role in both configs (which feeds the portfolio PDF). The general Profile line and portfolio cover sentence were removed. No headcounts.
+
+## Bold project titles | December 11
+
+- CV experience bullets that open with a project and period now draw that prefix in bold (`**title (period):**` in the builder; filled and stroked text, since the fonts have no bold face). The Network Division packet mirroring bullet is now titled `Data mirroring` / `데이터 미러링` with the full division window (2021.01-2024.06), because the user did not give a narrower period.
+- Update: the user gave the data mirroring period as 2021.06-2024.06 and confirmed the chatbot's one year. The project is now titled `Data Mirroring (High-throughput Packet Mirroring)` / `데이터 미러링 (고성능 패킷 미러링)` with that period on the website (experience row, card, details), every CV (experience bullet and project), and the portfolio configs.

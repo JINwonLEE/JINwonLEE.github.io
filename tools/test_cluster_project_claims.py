@@ -16,10 +16,10 @@ STABLE_CVS = (
     "CV-Kor.pdf",
 )
 DATED_CVS = (
-    "output/pdf/Jinwon-Lee-CV-Master-2026-11.pdf",
-    "output/pdf/Jinwon-Lee-CV-Platform-SRE-2026-11.pdf",
-    "output/pdf/Jinwon-Lee-CV-Applied-AI-2026-11.pdf",
-    "output/pdf/Jinwon-Lee-CV-Kor-2026-11.pdf",
+    "output/pdf/Jinwon-Lee-CV-Master-2026-12.pdf",
+    "output/pdf/Jinwon-Lee-CV-Platform-SRE-2026-12.pdf",
+    "output/pdf/Jinwon-Lee-CV-Applied-AI-2026-12.pdf",
+    "output/pdf/Jinwon-Lee-CV-Kor-2026-12.pdf",
 )
 
 

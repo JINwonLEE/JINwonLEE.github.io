@@ -11,6 +11,7 @@ const diagrams = [
   'thumb-ai-serving-global.svg', 'thumb-enterprise-chatbot.svg',
   'thumb-k8s-automation.svg', 'thumb-gitops-cicd.svg',
   'thumb-llm-cluster-monitoring.svg', 'thumb-offernow.svg',
+  'thumb-galaxy-translation.svg',
 ];
 let browser;
 const measured = [];
@@ -121,7 +122,7 @@ for (const [name, width] of [['desktop', 1440], ['mobile', 390]]) {
         await page.goto(`file://${root}/${filename}`, { waitUntil: 'load' });
         const openers = page.locator('.project-feature .card-open, .project-card .card-open');
         const count = await openers.count();
-        assert.equal(count, 10);
+        assert.equal(count, 11);
         for (let index = 0; index < count; index += 1) {
           const opener = openers.nth(index);
           await opener.evaluate(el => el.closest('.glow').scrollIntoView({ block: 'center', behavior: 'instant' }));

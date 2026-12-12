@@ -120,6 +120,32 @@ class ResumeDocument:
             lines.append(current)
         return lines
 
+    @staticmethod
+    def split_bold(text: str) -> tuple[str, str]:
+        """Split a leading **bold** prefix from the rest of a bullet."""
+        if text.startswith("**"):
+            end = text.index("**", 2)
+            return text[2:end], text[end + 2:]
+        return "", text
+
+    @classmethod
+    def plain(cls, text: str) -> str:
+        bold, rest = cls.split_bold(text)
+        return bold + rest
+
+    def draw_bold(self, x: float, y: float, text: str, size: float) -> None:
+        # Arial Unicode and most CJK fonts ship without a bold face, so bold is
+        # drawn as filled and stroked text.
+        self.canvas.saveState()
+        self.canvas.setStrokeColor(INK)
+        self.canvas.setLineWidth(size * 0.035)
+        obj = self.canvas.beginText(x, y)
+        obj.setFont(FONT, size)
+        obj.setTextRenderMode(2)
+        obj.textOut(text)
+        self.canvas.drawText(obj)
+        self.canvas.restoreState()
+
     def ensure(self, height: float) -> None:
         if self.y - height < self.bottom:
             self.new_page()
@@ -132,7 +158,7 @@ class ResumeDocument:
     def footer(self) -> None:
         self.canvas.setFillColor(MUTED)
         self.canvas.setFont(FONT, 6.8)
-        updated = "Updated Nov. 2026" if self.language == "en" else "2026.11 업데이트"
+        updated = "Updated Dec. 2026" if self.language == "en" else "2026.12 업데이트"
         self.canvas.drawString(self.left, 7.2 * mm, updated)
         self.canvas.drawRightString(
             self.width - self.right,
@@ -236,14 +262,21 @@ class ResumeDocument:
         leading += self.extra(LINE_GAP)
         indent = 10
         for item in items:
+            bold, _ = self.split_bold(item)
+            item = self.plain(item)
             lines = self.wrap(item, size, width - indent)
             self.ensure(len(lines) * leading + gap)
             self.canvas.setFillColor(CORAL)
             self.canvas.setFont(FONT, size)
             self.canvas.drawString(x, self.y, "-")
             self.canvas.setFillColor(INK)
-            for line in lines:
-                self.canvas.drawString(x + indent, self.y, line)
+            for index, line in enumerate(lines):
+                if index == 0 and bold and line.startswith(bold):
+                    self.draw_bold(x + indent, self.y, bold, size)
+                    self.canvas.setFont(FONT, size)
+                    self.canvas.drawString(x + indent + self.text_width(bold, size), self.y, line[len(bold):])
+                else:
+                    self.canvas.drawString(x + indent, self.y, line)
                 self.y -= leading
             self.y -= gap
 
@@ -287,7 +320,7 @@ class ResumeDocument:
 
     def experience(self, experience: Experience) -> None:
         bullet_lines = sum(
-            len(self.wrap(bullet, 8.0, self.usable_width - 20))
+            len(self.wrap(self.plain(bullet), 8.0, self.usable_width - 20))
             for bullet in experience.bullets
         )
         self.ensure(28 + bullet_lines * 11.0)
@@ -360,10 +393,10 @@ def english_experiences() -> tuple[Experience, ...]:
             "Jan. 2026 - Present",
             "Seoul, South Korea",
             (
-                "Design and build an internal AX Agent Platform on AWS EKS, adapting the agent runtime and deployment path to enterprise platform standards.",
+                "**AX Agent Platform (Jul. - Dec. 2026):** Led design and operation of the internal AX Agent Platform on AWS EKS, adapting the agent runtime and deployment path to enterprise platform standards, and handled team member evaluations and hiring interviews; since handed over.",
                 "Implemented self-service AX application delivery with automatic domain issuance, authorized-only access, and platform controls for authentication, authorization, security, and governance.",
                 "Enabled AX applications to call the existing enterprise LLM Gateway API through platform-side client compatibility and runtime integration.",
-                "Supported a Microsoft-collaborative B2C generative AI service through Korea and UK launch readiness, initial production operations, incident response, and stabilization from Jan. to Jun. 2026.",
+                "**B2C generative AI service (Jan. - Jun. 2026):** Led operations of a Microsoft-collaborative service for five months, covering Korea and UK launch readiness, initial production operations, incident response, and stabilization.",
             ),
         ),
         Experience(
@@ -372,10 +405,10 @@ def english_experiences() -> tuple[Experience, ...]:
             "Jul. 2024 - Dec. 2025",
             "Seoul, South Korea",
             (
-                "Led production delivery and application reliability for a company-wide AI chatbot serving 30,000 employees on internal Kubernetes clusters.",
-                "Owned releases across development, staging, and production while integrating application delivery with security and operational requirements.",
-                "Built container delivery pipelines with Docker, Kubernetes, GitHub Actions, ArgoCD, Helm, and Helmfile.",
+                "**Company-wide AI chatbot (2025):** Led operations and DevOps for one year for a chatbot serving 30,000 employees on internal Kubernetes clusters.",
+                "Owned development, staging, and production releases tied to security requirements, with Docker, Kubernetes, GitHub Actions, ArgoCD, Helm, and Helmfile pipelines.",
                 "Deployed Grafana, Prometheus, and OpenTelemetry observability for shared service visibility and operational diagnosis.",
+                "**Galaxy Z Fold6 live interpretation (Jul. 2024 - Jan. 2025):** Tuned and improved the English-to-Korean translation model.",
             ),
         ),
         Experience(
@@ -387,7 +420,7 @@ def english_experiences() -> tuple[Experience, ...]:
                 "Designed and delivered containerized applications with Docker, Helm, Kubernetes Operators, and AWS services including EKS, ECS, Route 53, RDS, and IAM.",
                 "Built and managed OpenShift, Kubernetes, and EKS environments for reliability, high availability, performance, and auto-scaling.",
                 "Designed and developed a Bash-based one-click Kubernetes cluster provisioning system for cloud developers.",
-                "Developed a Linux application that mirrors and forwards up to 130,000 packets per second under constrained system resources.",
+                "**Data mirroring (Jun. 2021 - Jun. 2024):** Developed a Linux application that mirrors and forwards up to 130,000 packets per second under constrained system resources.",
             ),
         ),
         Experience(
@@ -411,10 +444,10 @@ def korean_experiences() -> tuple[Experience, ...]:
             "2026.01 - 현재",
             "서울, 대한민국",
             (
-                "AWS EKS 기반 사내 AX Agent Platform을 설계·구축하고, 에이전트 런타임과 배포 경로를 사내 플랫폼 표준에 맞게 조정했습니다.",
+                "**AX Agent Platform (2026.07~12):** AWS EKS 기반 사내 AX Agent Platform의 설계·운영을 리딩하며 에이전트 런타임과 배포 경로를 사내 플랫폼 표준에 맞게 조정했고, 팀원 평가와 팀원 채용 면접 등 인사관리를 맡았습니다(현재 인계).",
                 "도메인 자동 발급과 인가된 사용자 전용 접근을 포함한 AX App 셀프서비스 배포 흐름을 구현하고 인증·인가·보안·거버넌스 통제를 담당했습니다.",
                 "AX App이 기존 사내 LLM Gateway API를 호출할 수 있도록 플랫폼 측 클라이언트 호환성과 런타임 연동을 제공했습니다.",
-                "2026.01~06 Microsoft와 협업한 B2C 생성형 AI 서비스의 한국·UK 출시 준비, 초기 운영, 장애 대응 및 안정화를 수행했습니다.",
+                "**B2C 생성형 AI 서비스 (2026.01~06):** Microsoft와 협업한 서비스의 운영을 5개월간 리딩하며 한국·UK 출시 준비, 초기 운영, 장애 대응 및 안정화를 수행했습니다.",
             ),
         ),
         Experience(
@@ -423,10 +456,10 @@ def korean_experiences() -> tuple[Experience, ...]:
             "2024.07 - 2025.12",
             "서울, 대한민국",
             (
-                "30,000명의 임직원이 사용하는 전사 AI 챗봇의 프로덕션 전달과 애플리케이션 신뢰성을 리딩했습니다.",
-                "개발·스테이징·프로덕션 릴리스를 담당하며 애플리케이션 전달을 보안 및 운영 요구사항과 연결했습니다.",
-                "Docker, Kubernetes, GitHub Actions, ArgoCD, Helm, Helmfile 기반 컨테이너 전달 파이프라인을 구축했습니다.",
+                "**사내 AI 챗봇 (2025):** 30,000명의 임직원이 사용하는 사내 AI 챗봇의 운영·DevOps를 1년간 리딩했습니다.",
+                "개발·스테이징·프로덕션 릴리스를 보안 요구사항과 연결하고, Docker, Kubernetes, GitHub Actions, ArgoCD, Helm, Helmfile 기반 전달 파이프라인을 구축했습니다.",
                 "Grafana, Prometheus, OpenTelemetry 관측 환경을 구축해 서비스 가시성과 운영 진단 체계를 강화했습니다.",
+                "**갤럭시 Z Fold6 동시통역 (2024.07~2025.01):** 영한 번역 모델 튜닝 및 성능 개선을 담당했습니다.",
             ),
         ),
         Experience(
@@ -438,7 +471,7 @@ def korean_experiences() -> tuple[Experience, ...]:
                 "Docker, Helm, Kubernetes Operator와 AWS EKS, ECS, Route 53, RDS, IAM을 활용해 컨테이너 애플리케이션을 설계·전달했습니다.",
                 "신뢰성·고가용성·성능·오토스케일링을 고려한 OpenShift, Kubernetes, EKS 환경을 구축·관리했습니다.",
                 "Bash 기반 원클릭 Kubernetes 클러스터 프로비저닝 시스템을 설계·개발했습니다.",
-                "제한된 시스템 리소스에서 초당 최대 130,000개 패킷을 미러링·전달하는 Linux 애플리케이션을 개발했습니다.",
+                "**데이터 미러링 (2021.06~2024.06):** 제한된 시스템 리소스에서 초당 최대 130,000개 패킷을 미러링·전달하는 Linux 애플리케이션을 개발했습니다.",
             ),
         ),
         Experience(
@@ -470,21 +503,33 @@ OFFERNOW_PROJECT_KO = Project(
 )
 
 
+FOLD6_PROJECT = Project(
+    "Galaxy Z Fold6 Live Interpretation | Samsung Research, Jul. 2024 - Jan. 2025",
+    "Owned tuning and performance improvement of the English-to-Korean translation model behind the live interpretation feature on the Galaxy Z Fold6.",
+)
+
+FOLD6_PROJECT_KO = Project(
+    "갤럭시 Z Fold6 동시통역 영한 번역 모델 | Samsung Research, 2024.07 - 2025.01",
+    "갤럭시 Z Fold6에 탑재된 동시통역 기능의 영어→한국어 번역 모델 튜닝과 성능 개선을 담당했습니다.",
+)
+
+
 CORE_PROJECTS_EN = (
     Project(
-        "Internal AX Agent Platform | Samsung Electronics, 2026 - Present",
-        "Built the AX Agent Platform on AWS EKS with runtime adaptation, automatic domains, authorized-only access, and integration with an existing enterprise LLM Gateway API.",
+        "Internal AX Agent Platform | Samsung Electronics, Jul. - Dec. 2026",
+        "Led design and operation of the AX Agent Platform on AWS EKS with runtime adaptation, automatic domains, authorized-only access, and integration with an existing enterprise LLM Gateway API, including team member evaluations and hiring interviews.",
     ),
     Project(
         "B2C Generative AI Service, Korea & UK | Samsung Electronics, Jan. - Jun. 2026",
-        "Ran Korea and UK launch readiness, initial production operations, incident response, and stabilization for a Microsoft-collaborative consumer AI service on Azure.",
+        "Led operations for five months: Korea and UK launch readiness, initial production operations, incident response, and stabilization for a Microsoft-collaborative consumer AI service on Azure.",
     ),
     Project(
-        "Company-wide AI Chatbot | Samsung Research, 2024 - 2025",
-        "Led production delivery and reliability for an AI chatbot used by 30,000 employees, with development, staging, and production Kubernetes releases tied to security requirements and Grafana, Prometheus, and OpenTelemetry observability.",
+        "Company-wide AI Chatbot | Samsung Research, 2025",
+        "Led operations and DevOps for one year for an AI chatbot used by 30,000 employees, with development, staging, and production Kubernetes releases tied to security requirements and Grafana, Prometheus, and OpenTelemetry observability.",
     ),
+    FOLD6_PROJECT,
     Project(
-        "High-throughput Packet Mirroring | Samsung Electronics Network Division, 2021 - 2024",
+        "Data Mirroring (High-throughput Packet Mirroring) | Samsung Electronics Network Division, Jun. 2021 - Jun. 2024",
         "Developed a Linux application that mirrors and forwards up to 130,000 packets per second under constrained system resources.",
     ),
     Project(
@@ -495,19 +540,20 @@ CORE_PROJECTS_EN = (
 
 CORE_PROJECTS_KO = (
     Project(
-        "사내 AX Agent Platform | 삼성전자, 2026 - 현재",
-        "런타임 조정, 도메인 자동 발급, 인가된 사용자 전용 접근 및 기존 사내 LLM Gateway API 연동을 제공하는 AX Agent Platform을 AWS EKS 기반으로 구축했습니다.",
+        "사내 AX Agent Platform | 삼성전자, 2026.07 - 12",
+        "설계·운영을 리딩하며 팀원 평가와 채용 면접도 맡았습니다. 런타임 조정, 도메인 자동 발급, 인가된 사용자 전용 접근 및 기존 사내 LLM Gateway API 연동을 제공하는 AX Agent Platform을 AWS EKS 기반으로 구축했습니다.",
     ),
     Project(
         "B2C 생성형 AI 서비스 한국·UK 출시 | 삼성전자, 2026.01 - 06",
-        "Microsoft와 협업한 Azure 기반 소비자 AI 서비스의 한국·UK 출시 준비, 초기 프로덕션 운영, 장애 대응 및 안정화를 수행했습니다.",
+        "Microsoft와 협업한 Azure 기반 소비자 AI 서비스의 운영을 5개월간 리딩하며 한국·UK 출시 준비, 초기 프로덕션 운영, 장애 대응 및 안정화를 수행했습니다.",
     ),
     Project(
-        "전사 AI 챗봇 | Samsung Research, 2024 - 2025",
-        "30,000명의 임직원이 사용하는 전사 AI 챗봇의 프로덕션 전달과 신뢰성을 리딩했습니다. 개발·스테이징·프로덕션 Kubernetes 릴리스를 보안 요구사항과 연결하고 Grafana, Prometheus, OpenTelemetry 관측 환경을 구축했습니다.",
+        "전사 AI 챗봇 | Samsung Research, 2025",
+        "30,000명의 임직원이 사용하는 전사 AI 챗봇의 운영·DevOps를 1년간 리딩했습니다. 개발·스테이징·프로덕션 Kubernetes 릴리스를 보안 요구사항과 연결하고 Grafana, Prometheus, OpenTelemetry 관측 환경을 구축했습니다.",
     ),
+    FOLD6_PROJECT_KO,
     Project(
-        "고성능 패킷 미러링 | 삼성전자 네트워크사업부, 2021 - 2024",
+        "데이터 미러링 (고성능 패킷 미러링) | 삼성전자 네트워크사업부, 2021.06 - 2024.06",
         "제한된 시스템 리소스에서 초당 최대 130,000개 패킷을 미러링·전달하는 Linux 애플리케이션을 개발했습니다.",
     ),
     Project(
@@ -527,7 +573,7 @@ def variants() -> tuple[ResumeVariant, ...]:
     )
     return (
         ResumeVariant(
-            filename="Jinwon-Lee-CV-Master-2026-11.pdf",
+            filename="Jinwon-Lee-CV-Master-2026-12.pdf",
             root_filename="CV-Eng.pdf",
             language="en",
             professional_title="AI Platform Engineer",
@@ -536,9 +582,9 @@ def variants() -> tuple[ResumeVariant, ...]:
                 "Builds and operates systems across agent runtime integration, delivery automation, access control, observability, incident response, and production stabilization.",
             ),
             evidence=(
-                "AX Agent Platform on AWS EKS",
-                "Production reliability for an enterprise AI service used by 30,000 employees",
-                "Korea and UK launches, incident response, and stabilization for a B2C generative AI service",
+                "Led design and operation of the AX Agent Platform on AWS EKS",
+                "Led operations and DevOps for an enterprise AI chatbot used by 30,000 employees",
+                "Led operations through Korea and UK launches of a Microsoft-collaborative B2C AI service",
             ),
             skills=(
                 ("Agent Platform", "AWS EKS, agent runtime integration, self-service delivery, automatic domains, existing LLM Gateway API integration"),
@@ -554,7 +600,7 @@ def variants() -> tuple[ResumeVariant, ...]:
             ),
         ),
         ResumeVariant(
-            filename="Jinwon-Lee-CV-Platform-SRE-2026-11.pdf",
+            filename="Jinwon-Lee-CV-Platform-SRE-2026-12.pdf",
             root_filename="CV-Platform-SRE.pdf",
             language="en",
             professional_title="Platform & Site Reliability Engineer",
@@ -582,7 +628,7 @@ def variants() -> tuple[ResumeVariant, ...]:
                 CLUSTER_MONITORING_PROJECT,
                 OFFERNOW_PROJECT,
                 Project(
-                    "High-throughput Packet Mirroring",
+                    "Data Mirroring (High-throughput Packet Mirroring), Jun. 2021 - Jun. 2024",
                     "Developed a resource-aware Linux application measured at up to 130,000 packets per second.",
                 ),
                 Project(
@@ -592,7 +638,7 @@ def variants() -> tuple[ResumeVariant, ...]:
             ),
         ),
         ResumeVariant(
-            filename="Jinwon-Lee-CV-Applied-AI-2026-11.pdf",
+            filename="Jinwon-Lee-CV-Applied-AI-2026-12.pdf",
             root_filename="CV-Applied-AI.pdf",
             language="en",
             professional_title="Applied AI & Platform Engineer",
@@ -606,7 +652,7 @@ def variants() -> tuple[ResumeVariant, ...]:
                 "Korea and UK launches and production stabilization for an Azure-based generative AI service",
             ),
             skills=(
-                ("Applied AI", "Agent application delivery, LLM-assisted incident analysis, model inference, LLM Gateway API integration"),
+                ("Applied AI", "Machine translation model tuning, agent application delivery, LLM-assisted incident analysis, model inference, LLM Gateway API integration"),
                 ("Software", "Python, Bash, Linux, API and runtime integration, asynchronous flows"),
                 ("Cloud Platform", "AWS EKS, Azure, Kubernetes, OpenShift, Docker, Helm/Helmfile, ArgoCD"),
                 ("Production Quality", "Authentication, authorization, governance, observability, incident response, rollout stabilization"),
@@ -618,6 +664,10 @@ def variants() -> tuple[ResumeVariant, ...]:
                     "Built the AX Agent Platform on AWS EKS with runtime adaptation, automatic domains, authorized-only access, and integration with an existing enterprise LLM Gateway API.",
                 ),
                 Project(
+                    "Galaxy Z Fold6 Live Interpretation",
+                    "Owned tuning and performance improvement of the English-to-Korean translation model behind Galaxy Z Fold6 live interpretation.",
+                ),
+                Project(
                     "TmaxOS AI Assistant",
                     "Built model inference, preprocessing, system integration, and asynchronous interaction flows for an OS-level AI assistant.",
                 ),
@@ -626,7 +676,7 @@ def variants() -> tuple[ResumeVariant, ...]:
             ),
         ),
         ResumeVariant(
-            filename="Jinwon-Lee-CV-Kor-2026-11.pdf",
+            filename="Jinwon-Lee-CV-Kor-2026-12.pdf",
             root_filename="CV-Kor.pdf",
             language="ko",
             professional_title="AI 플랫폼 엔지니어",
@@ -635,9 +685,9 @@ def variants() -> tuple[ResumeVariant, ...]:
                 "Agent 런타임 연동, 배포 자동화, 접근 제어, 관측, 장애 대응 및 프로덕션 안정화를 설계부터 운영까지 직접 이어갑니다.",
             ),
             evidence=(
-                "AWS EKS 기반 사내 AX Agent Platform",
-                "30,000명 임직원 대상 전사 AI 서비스 프로덕션 신뢰성",
-                "B2C 생성형 AI 서비스 한국·UK 출시·장애 대응·초기 안정화",
+                "AWS EKS 기반 사내 AX Agent Platform 설계·운영 리딩",
+                "30,000명 임직원 대상 사내 AI 챗봇 운영·DevOps 리딩",
+                "Microsoft 협업 B2C 생성형 AI 서비스 한국·UK 출시·운영 리딩",
             ),
             skills=(
                 ("Agent 플랫폼", "AWS EKS, Agent 런타임 연동, 셀프서비스 배포, 도메인 자동 발급, 기존 LLM Gateway API 연동"),
@@ -761,14 +811,16 @@ LEGACY_FILENAMES = {
         "Jinwon-Lee-CV-Eng-2026-08-v2.pdf",
         "Jinwon-Lee-CV-Eng-2026-08-v3.pdf",
         "Jinwon-Lee-CV-Master-2026-09.pdf",
+        "Jinwon-Lee-CV-Master-2026-11.pdf",
     ),
-    "CV-Platform-SRE.pdf": ("Jinwon-Lee-CV-Platform-SRE-2026-09.pdf",),
-    "CV-Applied-AI.pdf": ("Jinwon-Lee-CV-Applied-AI-2026-09.pdf",),
+    "CV-Platform-SRE.pdf": ("Jinwon-Lee-CV-Platform-SRE-2026-09.pdf", "Jinwon-Lee-CV-Platform-SRE-2026-11.pdf"),
+    "CV-Applied-AI.pdf": ("Jinwon-Lee-CV-Applied-AI-2026-09.pdf", "Jinwon-Lee-CV-Applied-AI-2026-11.pdf"),
     "CV-Kor.pdf": (
         "Jinwon-Lee-CV-Kor-2026-08.pdf",
         "Jinwon-Lee-CV-Kor-2026-08-v2.pdf",
         "Jinwon-Lee-CV-Kor-2026-08-v3.pdf",
         "Jinwon-Lee-CV-Kor-2026-09.pdf",
+        "Jinwon-Lee-CV-Kor-2026-11.pdf",
     ),
 }
 

@@ -7,7 +7,7 @@
     "phone": "+82 10-2422-1429",
     "location": "Seoul, South Korea",
     "avatar": "./assets/images/profile-photo.jpg",
-    "cv_file": "./CV-Eng.pdf?v=20261115-1"
+    "cv_file": "./CV-Eng.pdf?v=20261211-1"
   },
 
   "social": {
@@ -17,7 +17,7 @@
 
   "about": {
     "summary": [
-      "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production. At Samsung Electronics, I design and deliver an internal AX Agent Platform on AWS EKS and supported a B2C generative AI service on Azure through its Korea and UK launches and early production stabilization.",
+      "AI platform engineer with about eight years of experience delivering governed agent applications, cloud platforms, and user-facing services into production. At Samsung Electronics, I led the design and operation of an internal AX Agent Platform on AWS EKS, and before that led operations of a Microsoft-collaborative B2C generative AI service on Azure through its Korea and UK launches and early production stabilization.",
       "Hands-on with Python, Kubernetes, cloud-native architecture, agent runtime and API integration, delivery automation, observability, authentication and authorization, and incident response. I carry work from architecture and implementation through enterprise integration, rollout, and production operation."
     ]
   },
@@ -52,10 +52,10 @@
       "period": "2026 — Present",
       "location": "Seoul, S.Korea",
       "highlights": [
-        "AX Agent Platform | Jul. 2026 - Present: Design and deliver an internal platform on AWS EKS, adapting the agent runtime and deployment environment to enterprise platform standards",
+        "AX Agent Platform | Jul. 2026 - Dec. 2026: Led design and operation of an internal platform on AWS EKS, adapting the agent runtime and deployment environment to enterprise platform standards, handling team member evaluations and hiring interviews; since handed over",
         "Implemented a self-service application delivery workflow with automatic domain provisioning, authorized-only access, and consistent authentication, authorization, security, and governance controls",
         "Enabled deployed AX applications to use the existing enterprise LLM Gateway API through platform-side client compatibility and runtime integration",
-        "B2C Generative AI Service (Korea & UK) | Jan. 2026 - Jun. 2026: Collaborated with Microsoft on Korea and UK launch readiness, initial production operations, incident response, and early stabilization for an Azure-based consumer service"
+        "B2C Generative AI Service (Korea & UK) | Jan. 2026 - Jun. 2026: Led operations for five months in collaboration with Microsoft, covering Korea and UK launch readiness, initial production operations, incident response, and early stabilization for an Azure-based consumer service"
       ]
     },
     {
@@ -64,7 +64,8 @@
       "period": "2024 — 2025",
       "location": "Seoul, S.Korea",
       "highlights": [
-        "Led platform and application reliability for a company-wide AI chatbot service used by 30,000 employees on internal Kubernetes clusters",
+        "Company-wide AI Chatbot | 2025: Led operations and DevOps for one year for a chatbot used by 30,000 employees on internal Kubernetes clusters",
+        "Galaxy Z Fold6 Live Interpretation | Jul. 2024 - Jan. 2025: Owned tuning and performance improvement of the English-to-Korean translation model",
         "Owned production delivery across development, staging, and production environments, connecting application releases with security and operational requirements",
         "Built fully automated CI/CD pipelines with Docker, Kubernetes, GitHub Actions, and ArgoCD",
         "Deployed centralized monitoring with Grafana, Prometheus, and OpenTelemetry"
@@ -182,9 +183,9 @@
       "title": "Internal AX Agent Platform",
       "category": "infrastructure",
       "description": "Internal AX Agent Platform on AWS EKS with automated domains, access control, governance, and LLM Gateway integration.",
-      "detailedDescription": "Designed and built an internal AX Agent Platform on AWS EKS from July 2026, carrying the work from architecture and runtime adaptation through deployment and production operation. Translated enterprise deployment, access, security, and governance requirements into a self-service workflow where developers release AX applications, receive domains automatically, and restrict access to authorized users. The platform also enables applications to consume the existing enterprise LLM Gateway API through client-side compatibility and integration.",
+      "detailedDescription": "From July 2026, led the design and operation of an internal AX Agent Platform on AWS EKS, since handed over to another owner, carrying the work from architecture and runtime adaptation through deployment and production operation. Translated enterprise deployment, access, security, and governance requirements into a self-service workflow where developers release AX applications, receive domains automatically, and restrict access to authorized users. The platform also enables applications to consume the existing enterprise LLM Gateway API through client-side compatibility and integration.",
       "problem": "Enable teams to deploy AX applications quickly while enforcing enterprise access control, security, and AI governance.",
-      "role": "Owned end-to-end platform delivery from architecture and implementation through deployment and operation, including authentication, authorization, security, and internal governance.",
+      "role": "Led the work, including team member evaluations and hiring interviews, and owned end-to-end platform delivery from architecture and implementation through deployment and operation, including authentication, authorization, security, and internal governance.",
       "engineering": "AWS EKS, AX Agent runtime adaptation, automated domain provisioning, access control, policy enforcement, and client integration with the existing LLM Gateway.",
       "outcome": "Created a self-service path for governed AX application deployment with automatic domains and authorized-only access.",
       "relevance": "Demonstrates end-to-end enterprise application platform delivery across requirements, architecture, runtime compatibility, deployment automation, security, governance, and LLM integration.",
@@ -198,9 +199,9 @@
       "title": "B2C Generative AI Service (Korea & UK)",
       "category": "infrastructure",
       "description": "Microsoft Azure-based B2C generative AI service launched in Korea and the UK with initial production operations and incident response.",
-      "detailedDescription": "Collaborated with Microsoft on the Korea and UK launches of a B2C generative AI service on Azure. The work covered rollout readiness, initial production operations, incident response, and early service stabilization from January to June 2026.",
+      "detailedDescription": "Collaborated with Microsoft on the Korea and UK launches of a B2C generative AI service on Azure. Between January and June 2026, I led operations for five months, covering rollout readiness, initial production operations, incident response, and early service stabilization.",
       "problem": "Launch a consumer-facing generative AI service in Korea and the UK and stabilize its initial production operations.",
-      "role": "Delivered platform/SRE responsibilities for Korea and UK launch readiness, initial production operations, incident response, and early stabilization.",
+      "role": "Led operations and delivered platform/SRE responsibilities for Korea and UK launch readiness, initial production operations, incident response, and early stabilization.",
       "engineering": "Azure and Kubernetes operations, rollout readiness, production stabilization, and incident response.",
       "outcome": "Delivered Korea and UK launch readiness and early production stabilization, completing the engagement in June 2026.",
       "relevance": "Shows hands-on delivery experience for an international consumer application rollout and its transition into stable production operation.",
@@ -214,9 +215,9 @@
       "title": "Company-wide AI Chatbot Platform (30K Users)",
       "category": "infrastructure",
       "description": "Enterprise AI chatbot platform serving 30,000 employees with Kubernetes-based application delivery, reliability, and data protection.",
-      "detailedDescription": "Led the operation of a company-wide AI chatbot platform serving 30,000 employees on internal Kubernetes clusters. Responsibilities covered end-to-end infrastructure, platform, and application operations while meeting internal security, authentication, and data protection standards.",
+      "detailedDescription": "Led operations and DevOps for a company-wide AI chatbot platform serving 30,000 employees on internal Kubernetes clusters for one year. Responsibilities covered end-to-end infrastructure, platform, and application operations while meeting internal security, authentication, and data protection standards.",
       "problem": "Provide a reliable internal AI assistant platform for tens of thousands of employees.",
-      "role": "Led platform and application reliability across development, staging, and production, connecting releases with security and operational requirements.",
+      "role": "Led and owned platform and application reliability across development, staging, and production, connecting releases with security and operational requirements.",
       "engineering": "Kubernetes operations, Helm/Helmfile IaC, AI service delivery, authentication, and data protection compliance.",
       "outcome": "Supported a company-wide AI service with production-grade operating standards.",
       "relevance": "Shows enterprise application delivery and production ownership for a large internal user base.",
@@ -243,20 +244,20 @@
       "featured": true
     },
     {
-      "title": "LLM Evaluation Contribution",
+      "title": "Galaxy Z Fold6 Live Interpretation: EN→KO Translation Model",
       "category": "ai/ml",
-      "description": "Contributed to LLM evaluation work for machine translation.",
-      "detailedDescription": "Contributed to LLM evaluation work for machine translation.",
-      "problem": "Compare LLM outputs for machine translation tasks.",
-      "role": "Contributed to the evaluation work.",
-      "engineering": "Machine translation evaluation workflows.",
-      "outcome": "Participated in model comparison activities.",
-      "relevance": "Additional experience alongside platform engineering and production operations.",
-      "technologies": [],
-      "image": "./assets/images/thumb-llm-evaluation.svg",
-      "detailedImage": "./assets/images/thumb-llm-evaluation.svg",
+      "description": "Tuning and performance improvement of the English-to-Korean translation model behind Galaxy Z Fold6 live interpretation.",
+      "detailedDescription": "From July 2024 to January 2025, owned tuning and performance improvement of the English-to-Korean translation model behind the live interpretation feature on the Galaxy Z Fold6. Also contributed to LLM evaluation work for machine translation.",
+      "problem": "Raise the quality of English-to-Korean translation for the live interpretation feature.",
+      "role": "Owned tuning and performance improvement of the English-to-Korean translation model.",
+      "engineering": "English-to-Korean translation model tuning, translation output comparison and evaluation.",
+      "outcome": "Contributed to an improved English-to-Korean translation model for Galaxy Z Fold6 live interpretation.",
+      "relevance": "Shows hands-on model work on a shipped consumer AI feature alongside platform engineering and production operations.",
+      "technologies": ["Machine Translation", "Model Tuning", "English→Korean", "Galaxy AI"],
+      "image": "./assets/images/thumb-galaxy-translation.svg",
+      "detailedImage": "./assets/images/thumb-galaxy-translation.svg",
       "url": "",
-      "featured": false
+      "featured": true
     },
     {
       "title": "GitOps CI/CD Pipeline with ArgoCD",
@@ -291,9 +292,9 @@
       "featured": false
     },
     {
-      "title": "High-throughput Packet Mirroring Application",
+      "title": "Data Mirroring (High-throughput Packet Mirroring)",
       "category": "infrastructure",
-      "description": "Real-time packet mirroring application that forwarded up to 130,000 packets/sec under constrained resources.",
+      "description": "Jun. 2021 - Jun. 2024: real-time data mirroring application that forwarded up to 130,000 packets/sec under constrained resources.",
       "detailedDescription": "Developed an application that mirrors up to 130,000 packets per second in real time and forwards them to a target server within constrained system resources. This work emphasizes system-level performance, resource awareness, and reliable data movement.",
       "problem": "Network/application teams needed real-time packet forwarding under limited system resources.",
       "role": "Implemented the packet mirroring application and tuned it for resource-constrained operation.",

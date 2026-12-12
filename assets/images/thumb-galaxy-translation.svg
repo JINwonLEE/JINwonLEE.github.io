@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="0.55" stop-color="#202022"/>
+      <stop offset="1" stop-color="#111114"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <circle cx="680" cy="80" r="150" fill="#72b7ff" opacity="0.07"/>
+  <circle cx="92" cy="430" r="180" fill="#ffffff" opacity="0.035"/>
+  <text x="44" y="70" fill="#fff8ea" font-size="30" font-weight="750" font-family="Inter, Arial, sans-serif">Galaxy Z Fold6 Interpreter</text>
+  <text x="44" y="104" fill="#b9b2a7" font-size="17" font-weight="500" font-family="Inter, Arial, sans-serif">English → Korean translation model tuning</text>
+  <rect x="74" y="177" width="135" height="180" rx="20" fill="#222226" stroke="#514634" stroke-width="2" opacity="1"/>
+  <text x="141.5" y="237" text-anchor="middle" dominant-baseline="central" fill="#f2c46d" font-size="18" font-weight="650" font-family="Inter, Arial, sans-serif">English</text>
+  <text x="141.5" y="267" text-anchor="middle" dominant-baseline="central" fill="#d7d2c8" font-size="18" font-weight="500" font-family="Inter, Arial, sans-serif">Speech</text>
+  <text x="141.5" y="297" text-anchor="middle" dominant-baseline="central" fill="#d7d2c8" font-size="18" font-weight="500" font-family="Inter, Arial, sans-serif">Text</text>
+  <rect x="315" y="142" width="178" height="206" rx="22" fill="#1f2533" stroke="#4c7893" stroke-width="2" opacity="1"/>
+  <text x="404" y="184" text-anchor="middle" dominant-baseline="central" fill="#f2c46d" font-size="18" font-weight="650" font-family="Inter, Arial, sans-serif">EN → KO</text>
+  <text x="404" y="218" text-anchor="middle" dominant-baseline="central" fill="#f6f4ee" font-size="24" font-weight="750" font-family="Inter, Arial, sans-serif">Model</text>
+  <rect x="350" y="260" width="108" height="40" rx="12" fill="#25324a" stroke="#72b7ff" stroke-width="2" opacity="1"/>
+  <text x="404" y="280" text-anchor="middle" dominant-baseline="central" fill="#e2efff" font-size="19" font-weight="700" font-family="Inter, Arial, sans-serif">Tuning</text>
+  <rect x="584" y="177" width="136" height="180" rx="20" fill="#222226" stroke="#514634" stroke-width="2" opacity="1"/>
+  <text x="652" y="237" text-anchor="middle" dominant-baseline="central" fill="#f2c46d" font-size="18" font-weight="650" font-family="Inter, Arial, sans-serif">Korean</text>
+  <text x="652" y="267" text-anchor="middle" dominant-baseline="central" fill="#d7d2c8" font-size="18" font-weight="500" font-family="Inter, Arial, sans-serif">Live</text>
+  <text x="652" y="297" text-anchor="middle" dominant-baseline="central" fill="#d7d2c8" font-size="18" font-weight="500" font-family="Inter, Arial, sans-serif">Output</text>
+  <line x1="209" y1="267" x2="315" y2="245" stroke="#72b7ff" stroke-width="4" stroke-linecap="round"/>
+  <line x1="493" y1="245" x2="584" y2="267" stroke="#72b7ff" stroke-width="4" stroke-linecap="round"/>
+</svg>
