@@ -133,3 +133,4 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 ## Wording: no "리딩" | December 12
 
 - The user asked that the word "리딩" not appear on either site, the CVs, or the portfolio. Korean now uses "주도" (and "책임" for reliability); English "Led" became "Owned" (design and operation) or "Ran" (operations, DevOps). Do not reintroduce "리딩" or "Led"/"leading" for these entries.
+- Follow-up (December 12): the user also asked to drop "주도" and the English "Owned"/"Ran", and said no leadership verb is needed. Korean now uses plain "담당"/"맡다" and section titles without a verb (e.g. "AX Agent Platform 설계·운영"); English uses "Designed and operated", "Operated", "Handled", or a noun phrase. The `Ownership` label in English case facts is now `Scope`. Do not reintroduce 리딩, 주도, 총괄, Led, Owned, Ran, or Headed.

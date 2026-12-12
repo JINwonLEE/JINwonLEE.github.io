@@ -256,7 +256,7 @@ class PortfolioPDF:
             if "Generative AI" in title:
                 return "Experience delivering Korea and UK launch readiness, production stabilization, and incident response for a consumer generative AI service."
             if "Chatbot" in title:
-                return "Experience owning application delivery and reliability for tens of thousands of internal users."
+                return "Experience handling application delivery and reliability for tens of thousands of internal users."
             if "AI Services" in title:
                 return "Experience connecting LLM application operations with authentication, observability, and runtime reliability."
             if "Cluster" in title:
@@ -282,7 +282,7 @@ class PortfolioPDF:
         if "생성형 AI" in title:
             return "소비자 대상 생성형 AI 서비스의 한국·UK 출시 준비, 초기 안정화, 장애 대응을 수행한 경험입니다."
         if "챗봇" in title:
-            return "수만 명 규모의 내부 사용자를 위한 애플리케이션 전달과 신뢰성을 책임진 경험입니다."
+            return "수만 명 규모의 내부 사용자를 위한 애플리케이션 전달과 신뢰성을 다룬 경험입니다."
         if "인프라 운영" in title:
             return "LLM 애플리케이션 운영을 인증, 관측 가능성, 런타임 안정성과 연결한 경험입니다."
         if "클러스터" in title:
