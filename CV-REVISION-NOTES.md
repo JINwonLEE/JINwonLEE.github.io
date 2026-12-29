@@ -8,13 +8,7 @@ The shared portfolio position is:
 
 This preserves the strongest verified career signal, production platform engineering, while making direct Applied AI work easier to inspect.
 
-Role-specific CV variants change emphasis without changing career facts:
-
-- AI Platform & Reliability: agent platform delivery, governed runtime integration, observability, incident response, and production stabilization
-- Platform/SRE: cloud runtime, delivery automation, observability, incident response, and security controls
-- Applied AI: agent application delivery, LLM-assisted incident analysis, access control, model integration, rollout, and production operation
-
-The public website lists only **English CV** (`CV-Eng.pdf`) and **Korean CV** (`CV-Kor.pdf`). Do not add role-specific variants to the navigation, hero, or download list. Existing variant files remain available at their historical URLs but are not advertised on the website.
+The public website lists only **English CV** (`CV-Eng.pdf`) and **Korean CV** (`CV-Kor.pdf`). These are the only two CVs the builder generates.
 
 ## September changes
 
@@ -141,3 +135,7 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 - Profile summaries now open with `Platform and infrastructure engineer…` / `…플랫폼·인프라 엔지니어입니다`.
 - Past employment role lines such as `SRE / AI Platform Engineer` stay, because they describe the job held at the time.
 - The Platform-SRE and Applied-AI variants keep their own titles.
+
+## December 30: role-specific CVs removed
+
+- The user asked to delete `CV-Platform-SRE.pdf` and `CV-Applied-AI.pdf`. Their builder entries are gone too. Do not add them back. Earlier entries in this file that mention these variants are history.

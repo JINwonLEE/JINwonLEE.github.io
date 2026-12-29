@@ -11,14 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED_TOOLS = ("Terraform", "Ansible")
 STABLE_CVS = (
     "CV-Eng.pdf",
-    "CV-Platform-SRE.pdf",
-    "CV-Applied-AI.pdf",
     "CV-Kor.pdf",
 )
 DATED_CVS = (
     "output/pdf/Jinwon-Lee-CV-Master-2026-12.pdf",
-    "output/pdf/Jinwon-Lee-CV-Platform-SRE-2026-12.pdf",
-    "output/pdf/Jinwon-Lee-CV-Applied-AI-2026-12.pdf",
     "output/pdf/Jinwon-Lee-CV-Kor-2026-12.pdf",
 )
 
@@ -75,6 +71,7 @@ class PublicClaimsTest(unittest.TestCase):
             self.assertIn(filename, combined)
         for filename in ("CV-Platform-SRE.pdf", "CV-Applied-AI.pdf"):
             self.assertNotIn(filename, combined)
+            self.assertFalse((ROOT / filename).exists())
         self.assertIn(">English CV</a>", combined)
         self.assertIn(">Korean CV</a>", combined)
         for tool in EXCLUDED_TOOLS:
@@ -99,7 +96,7 @@ class PublicClaimsTest(unittest.TestCase):
             self.assertIn(title, content)
             self.assertNotIn("enterprise-ai-assistant", content)
             outputs = (
-                ("CV-Eng.pdf", "CV-Applied-AI.pdf", "CV-Platform-SRE.pdf", "Portfolio-Eng.pdf")
+                ("CV-Eng.pdf", "Portfolio-Eng.pdf")
                 if language == "en" else ("CV-Kor.pdf", "Portfolio-Kor.pdf")
             )
             for filename in outputs:
@@ -124,7 +121,7 @@ class PublicClaimsTest(unittest.TestCase):
             self.assertIn(project, content)
             self.assertIn(award, content)
             outputs = (
-                ("CV-Eng.pdf", "CV-Applied-AI.pdf", "CV-Platform-SRE.pdf", "Portfolio-Eng.pdf")
+                ("CV-Eng.pdf", "Portfolio-Eng.pdf")
                 if language == "en" else ("CV-Kor.pdf", "Portfolio-Kor.pdf")
             )
             for filename in outputs:

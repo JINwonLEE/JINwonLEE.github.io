@@ -1,6 +1,6 @@
 # Portfolio Update Guide
 
-This repository publishes the bilingual portfolio at `jinwonlee.github.io`, generates role-specific CVs, and contains the public Enterprise AI Assistant reference implementation.
+This repository publishes the bilingual portfolio at `jinwonlee.github.io`, generates the English and Korean CVs, and contains the public Enterprise AI Assistant reference implementation.
 
 ## Source of truth
 
@@ -9,7 +9,7 @@ This repository publishes the bilingual portfolio at `jinwonlee.github.io`, gene
 - `index-ko.html`: redirect to `index.html`, kept so older links still work
 - `portfolio-config.json`: English project data used by the portfolio PDF builder
 - `portfolio-config-ko.json`: Korean project data used by the portfolio PDF builder
-- `tools/build_resume_pdfs.py`: content and layout for every CV variant
+- `tools/build_resume_pdfs.py`: content and layout for both CVs
 - `tools/build_portfolio_pdf.py`: content and layout for the downloadable portfolio PDFs
 
 The website is intentionally static and does not fetch the JSON configs. When career facts change, update both HTML files, both config files, and the CV builder from the same verified evidence. Each project appears twice in a page: its card in the Projects section and its `<template id="detail-…">` block near the end of the file, which fills the details window. Keep the two, and the matching config entry, in step.
@@ -20,14 +20,12 @@ Keep the shared website position broad enough for both role families:
 
 `Platform & Infra Engineer` (Korean CV: `플랫폼·인프라 엔지니어`)
 
-Use the role-specific CVs for application emphasis:
+The public CVs are:
 
 - `CV-Eng.pdf`: platform and infrastructure master CV
-- `CV-Platform-SRE.pdf`: platform and reliability emphasis
-- `CV-Applied-AI.pdf`: Applied AI and AI application emphasis
 - `CV-Kor.pdf`: Korean master CV
 
-Do not add a `Target Role` or `Target Fit` block to the CV. The professional title can change by variant, while the underlying career facts stay identical.
+Do not add a `Target Role` or `Target Fit` block to the CV.
 
 ## Generate documents
 

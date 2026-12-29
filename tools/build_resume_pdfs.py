@@ -610,82 +610,6 @@ def variants() -> tuple[ResumeVariant, ...]:
             ),
         ),
         ResumeVariant(
-            filename="Jinwon-Lee-CV-Platform-SRE-2026-12.pdf",
-            root_filename="CV-Platform-SRE.pdf",
-            language="en",
-            professional_title="Platform & Site Reliability Engineer",
-            summary=(
-                "Platform and site reliability engineer with about eight years of experience building and operating cloud-native application platforms across AWS EKS, Azure, Kubernetes, and OpenShift.",
-                "Combines platform software, release automation, observability, access control, and incident response to move services into reliable production operation.",
-            ),
-            evidence=(
-                "AWS EKS agent platform with automated domains and authorized-only access",
-                "Production delivery and reliability for a 30,000-employee AI service",
-                "Kubernetes delivery, observability, and incident response across cloud environments",
-            ),
-            skills=(
-                ("Platform", "AWS EKS, Kubernetes, OpenShift, Azure, Docker, Helm/Helmfile, Kubernetes Operators"),
-                ("Delivery Automation", "ArgoCD, GitOps, GitHub Actions, Jenkins, CI/CD, Bash-based cluster provisioning"),
-                ("Reliability", "Grafana, Prometheus, OpenTelemetry, high availability, auto-scaling, incident response"),
-                ("Software & Security", "Python, Bash, Linux, API integration, authentication, authorization, security governance"),
-            ),
-            experiences=experiences,
-            projects=(
-                Project(
-                    "Kubernetes Cluster Automation",
-                    "Designed and developed a Bash-based one-click provisioning system for repeatable developer Kubernetes environments.",
-                ),
-                CLUSTER_MONITORING_PROJECT,
-                OFFERNOW_PROJECT,
-                Project(
-                    "Data Mirroring (High-throughput Packet Mirroring), Jun. 2021 - Jun. 2024",
-                    "Developed a resource-aware Linux application measured at up to 130,000 packets per second.",
-                ),
-                Project(
-                    "Internal AX Agent Platform",
-                    "Built the AX Agent Platform on AWS EKS with automatic domains, authorized-only access, enterprise security controls, and compatibility with an existing LLM Gateway API.",
-                ),
-            ),
-        ),
-        ResumeVariant(
-            filename="Jinwon-Lee-CV-Applied-AI-2026-12.pdf",
-            root_filename="CV-Applied-AI.pdf",
-            language="en",
-            professional_title="Applied AI & Platform Engineer",
-            summary=(
-                "Applied AI and platform engineer with about eight years of experience turning enterprise requirements into production systems, including agent application delivery, model integration, access control, rollout, and reliability engineering.",
-                "Builds hands-on across Python application logic, cloud-native runtime integration, security controls, rollout, and production operations.",
-            ),
-            evidence=(
-                "Governed AX application delivery with existing enterprise LLM Gateway integration",
-                "Production delivery and reliability for an enterprise AI service used by 30,000 employees",
-                "Korea and UK launches and production stabilization for an Azure-based generative AI service",
-            ),
-            skills=(
-                ("Applied AI", "Machine translation model tuning, agent application delivery, LLM-assisted incident analysis, model inference, LLM Gateway API integration"),
-                ("Software", "Python, Bash, Linux, API and runtime integration, asynchronous flows"),
-                ("Cloud Platform", "AWS EKS, Azure, Kubernetes, OpenShift, Docker, Helm/Helmfile, ArgoCD"),
-                ("Production Quality", "Authentication, authorization, governance, observability, incident response, rollout stabilization"),
-            ),
-            experiences=experiences,
-            projects=(
-                Project(
-                    "Internal AX Agent Platform",
-                    "Built the AX Agent Platform on AWS EKS with runtime adaptation, automatic domains, authorized-only access, and integration with an existing enterprise LLM Gateway API.",
-                ),
-                Project(
-                    "Galaxy Z Fold6 Live Interpretation",
-                    "Worked on tuning and performance improvement of the English-to-Korean translation model behind Galaxy Z Fold6 live interpretation.",
-                ),
-                Project(
-                    "TmaxOS AI Assistant",
-                    "Built model inference, preprocessing, system integration, and asynchronous interaction flows for an OS-level AI assistant.",
-                ),
-                CLUSTER_MONITORING_PROJECT,
-                OFFERNOW_PROJECT,
-            ),
-        ),
-        ResumeVariant(
             filename="Jinwon-Lee-CV-Kor-2026-12.pdf",
             root_filename="CV-Kor.pdf",
             profile_link=WEBSITE_LINK,
@@ -824,8 +748,6 @@ LEGACY_FILENAMES = {
         "Jinwon-Lee-CV-Master-2026-09.pdf",
         "Jinwon-Lee-CV-Master-2026-11.pdf",
     ),
-    "CV-Platform-SRE.pdf": ("Jinwon-Lee-CV-Platform-SRE-2026-09.pdf", "Jinwon-Lee-CV-Platform-SRE-2026-11.pdf"),
-    "CV-Applied-AI.pdf": ("Jinwon-Lee-CV-Applied-AI-2026-09.pdf", "Jinwon-Lee-CV-Applied-AI-2026-11.pdf"),
     "CV-Kor.pdf": (
         "Jinwon-Lee-CV-Kor-2026-08.pdf",
         "Jinwon-Lee-CV-Kor-2026-08-v2.pdf",
