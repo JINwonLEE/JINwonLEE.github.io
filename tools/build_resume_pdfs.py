@@ -33,6 +33,8 @@ BLUE = colors.HexColor("#2F5FA7")
 LINE = colors.HexColor("#D9E1DC")
 SOFT = colors.HexColor("#F3F7F5")
 
+WEBSITE_LINK = "jinwonlee.github.io"
+
 # Spacing added per unit of a page's spacing factor (points).
 SECTION_GAP = 10.0
 ITEM_GAP = 6.0
@@ -69,6 +71,7 @@ class ResumeVariant:
     skills: Sequence[tuple[str, str]]
     experiences: Sequence[Experience]
     projects: Sequence[Project]
+    profile_link: str = "github.com/JINwonLEE"
 
 
 class ResumeDocument:
@@ -78,6 +81,7 @@ class ResumeDocument:
         language: str,
         title: str,
         spacing: dict[int, float] | None = None,
+        profile_link: str = "github.com/JINwonLEE",
     ):
         self.path = path
         # Per-page spacing factor chosen by build_resume so each page's free
@@ -87,6 +91,7 @@ class ResumeDocument:
         self.free_space: dict[int, float] = {}
         self.language = language
         self.title = title
+        self.profile_link = profile_link
         self.canvas = canvas.Canvas(path, pagesize=A4)
         self.width, self.height = A4
         self.left = 16 * mm
@@ -202,7 +207,7 @@ class ResumeDocument:
             if self.language == "en"
             else "서울, 대한민국  |  +82 10-2422-1429  |  dlwlsdnjsehs1993@gmail.com"
         )
-        links = "github.com/JINwonLEE  |  linkedin.com/in/jwl1993"
+        links = f"{self.profile_link}  |  linkedin.com/in/jwl1993"
 
         self.canvas.setFillColor(ACCENT)
         self.canvas.rect(self.left, self.y - 38, 3.2, 40, fill=1, stroke=0)
@@ -216,6 +221,10 @@ class ResumeDocument:
         self.canvas.setFont(FONT, 7.4)
         self.canvas.drawRightString(self.width - self.right, self.y - 7, contact)
         self.canvas.drawRightString(self.width - self.right, self.y - 20, links)
+        if self.profile_link == WEBSITE_LINK:
+            x = self.width - self.right - self.text_width(links, 7.4)
+            end = x + self.text_width(self.profile_link, 7.4)
+            self.canvas.linkURL(f"https://{WEBSITE_LINK}", (x, self.y - 22, end, self.y - 13), relative=0)
         self.y -= 49
         self.draw_rule(self.y, ACCENT, 1.2)
         self.y -= 9
@@ -575,6 +584,7 @@ def variants() -> tuple[ResumeVariant, ...]:
         ResumeVariant(
             filename="Jinwon-Lee-CV-Master-2026-12.pdf",
             root_filename="CV-Eng.pdf",
+            profile_link=WEBSITE_LINK,
             language="en",
             professional_title="Platform & Infra Engineer",
             summary=(
@@ -678,6 +688,7 @@ def variants() -> tuple[ResumeVariant, ...]:
         ResumeVariant(
             filename="Jinwon-Lee-CV-Kor-2026-12.pdf",
             root_filename="CV-Kor.pdf",
+            profile_link=WEBSITE_LINK,
             language="ko",
             professional_title="플랫폼·인프라 엔지니어",
             summary=(
@@ -730,7 +741,7 @@ def build_resume(variant: ResumeVariant) -> str:
 
 
 def render_resume(variant: ResumeVariant, path: str, spacing: dict[int, float]) -> ResumeDocument:
-    doc = ResumeDocument(path, variant.language, variant.professional_title, spacing)
+    doc = ResumeDocument(path, variant.language, variant.professional_title, spacing, variant.profile_link)
     doc.header()
     doc.section("Profile" if variant.language == "en" else "프로필")
     for paragraph in variant.summary:
