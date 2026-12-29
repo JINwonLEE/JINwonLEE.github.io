@@ -138,4 +138,4 @@ Source: the user's message of 2026-12-11. Four items were added and merged with 
 
 ## December 30: role-specific CVs removed
 
-- The user asked to delete `CV-Platform-SRE.pdf` and `CV-Applied-AI.pdf`. Their builder entries are gone too. Do not add them back. Earlier entries in this file that mention these variants are history.
+- The user asked to delete `CV-Platform-SRE.pdf` and `CV-Applied-AI.pdf`. Their dated copies under `output/pdf/` were deleted too. Their builder entries are gone too. Do not add them back. Earlier entries in this file that mention these variants are history.
